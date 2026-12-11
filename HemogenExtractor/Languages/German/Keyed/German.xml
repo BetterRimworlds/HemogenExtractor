@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Hämogen: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Wie viele Hämogenbeutel die Kolonie vorrätig halten soll. Die Schaltfläche zeigt zuerst das Ziel, dann den aktuellen Bestand.\n\nKolonisten spenden Blut als Freizeit und ziehen es anderem Spaß vor, solange das Ziel nicht erreicht ist. Jeder Besuch ergibt einen Beutel und drei Tage gute Laune. Der Regler geht von {0} bis {1}. Laufen mehrere Blutinfusionsstationen, gilt die höchste Einstellung.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Gewünschte Hämogenbeutel: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Blut spenden</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} hat einen Hämogenbeutel gespendet.</HE_DonatedHemogen>
+  <HE_BedInspect>Blutinfusionsziel: {0} Hämogenbeutel (Kolonie hat {1}).</HE_BedInspect>
+  <HE_StationInspect>Gewünschte Hämogenbeutel: {0} (Kolonie hat {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>Nicht mit einem Intensivbett verbunden. Stelle sie direkt neben ein medizinisches Intensivbett.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>Das verbundene Intensivbett hat keinen Vitalmonitor. Die Spende bleibt verborgen, bis ein Vitalmonitor mit diesem Bett verbunden ist.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>Die Blutinfusionsstation hat keinen Strom.</HE_StationUnpowered>
+  <HE_BedNotReady>Blutinfusion nicht bereit</HE_BedNotReady>
+  <HE_NotColonist>kein Kolonist</HE_NotColonist>
+  <HE_TooYoung>zu jung</HE_TooYoung>
+  <HE_Drafted>im Kampfmodus</HE_Drafted>
+  <HE_CantMove>kann sich nicht bewegen</HE_CantMove>
+  <HE_CantBleed>kann nicht bluten</HE_CantBleed>
+  <HE_Sanguophage>Sanguophage</HE_Sanguophage>
+  <HE_Hemogenic>hämogenisch</HE_Hemogenic>
+  <HE_Deathresting>im Todesschlaf</HE_Deathresting>
+  <HE_AlreadyScheduled>Entnahme bereits geplant</HE_AlreadyScheduled>
+  <HE_NoDoctor>kein Arzt verfügbar</HE_NoDoctor>
+  <HE_ActiveThreat>aktive Bedrohung auf der Karte</HE_ActiveThreat>
+  <HE_Pregnant>schwanger</HE_Pregnant>
+  <HE_Sick>krank</HE_Sick>
+  <HE_NeedsTreatment>braucht Behandlung</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>Am wenigsten geübte Ärzte für Blutspenden bevorzugen</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Beschränkt Freizeit-Blutentnahmen zuerst auf deine Ärzte mit der niedrigsten Fertigkeit und erweitert den Kreis, wenn sie beschäftigt sind. Ausschalten ist schneller, weil Fertigkeitssuchen und regelmäßige Ersatzprüfungen entfallen.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>nicht genug Blut</HE_NotEnoughBlood>
+  <HE_Forbidden>verboten</HE_Forbidden>
+  <HE_BedOccupied>Bett belegt</HE_BedOccupied>
+  <HE_BedOwned>für jemand anderen reserviert</HE_BedOwned>
+  <HE_QuotaMet>genug Hämogenbeutel</HE_QuotaMet>
+  <HE_CantReach>nicht erreichbar</HE_CantReach>
+  <HE_Reserved>reserviert</HE_Reserved>
+  <HE_BiotechRequired>benötigt Biotech</HE_BiotechRequired>
+
+</LanguageData>

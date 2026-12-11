@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Hemogeeni: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Kuinka monta hemogeenipakkausta siirtokunnan tulisi pitää. Painike näyttää tavoitteen ja sen jälkeen, kuinka monta siirtokunnalla nyt on.\n\nSiirtolaiset luovuttavat verta virkistykseksi ja valitsevat sen muun ilon edelle, kunnes tavoite täyttyy. Jokainen käynti antaa yhden pakkauksen ja hyvän mielen kolmeksi päiväksi. Liukusäädin kulkee arvosta {0} arvoon {1}. Jos useampi veriasema on käynnissä, korkein asetus on tavoite.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Halutut hemogeenipakkaukset: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Luovuta verta</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} luovutti hemogeenipakkauksen.</HE_DonatedHemogen>
+  <HE_BedInspect>Veritavoite: {0} hemogeenipakkausta (siirtokunnalla on {1}).</HE_BedInspect>
+  <HE_StationInspect>Halutut hemogeenipakkaukset: {0} (siirtokunnalla on {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>Ei ole kytketty lääkintävuoteeseen. Aseta se suoraan lääkinnällisen lääkintävuoteen viereen.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>Kytketyllä lääkintävuoteella ei ole terveydentilan näyttöä. Luovutus pysyy piilossa, kunnes siihen vuoteeseen kytketään terveydentilan näyttö.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>Veriasemassa ei ole virtaa.</HE_StationUnpowered>
+  <HE_BedNotReady>veriasema ei ole valmis</HE_BedNotReady>
+  <HE_NotColonist>ei siirtolainen</HE_NotColonist>
+  <HE_TooYoung>liian nuori</HE_TooYoung>
+  <HE_Drafted>värvätty</HE_Drafted>
+  <HE_CantMove>ei voi liikkua</HE_CantMove>
+  <HE_CantBleed>ei voi vuotaa verta</HE_CantBleed>
+  <HE_Sanguophage>sanguofaagi</HE_Sanguophage>
+  <HE_Hemogenic>hemogeeninen</HE_Hemogenic>
+  <HE_Deathresting>kuolonlevossa</HE_Deathresting>
+  <HE_AlreadyScheduled>otto on jo ajastettu</HE_AlreadyScheduled>
+  <HE_NoDoctor>lääkäriä ei ole vapaana</HE_NoDoctor>
+  <HE_ActiveThreat>kartalla on aktiivinen uhka</HE_ActiveThreat>
+  <HE_Pregnant>raskaana</HE_Pregnant>
+  <HE_Sick>sairas</HE_Sick>
+  <HE_NeedsTreatment>tarvitsee hoitoa</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>Suosi vähiten taitavia lääkäreitä verenluovutuksessa</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Rajoittaa virkistysluovutukset ensin matalimman taidon lääkäreihin ja laajentaa joukkoa, jos he ovat kiireisiä. Pois päältä tämä on nopeampi, koska lääkärien taitojen tarkistus ja säännölliset varatarkistukset jäävät väliin.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>verta ei ole tarpeeksi</HE_NotEnoughBlood>
+  <HE_Forbidden>kielletty</HE_Forbidden>
+  <HE_BedOccupied>vuode varattu</HE_BedOccupied>
+  <HE_BedOwned>varattu jollekulle muulle</HE_BedOwned>
+  <HE_QuotaMet>hemogeenipakkauksia on tarpeeksi</HE_QuotaMet>
+  <HE_CantReach>ei pääse perille</HE_CantReach>
+  <HE_Reserved>varattu</HE_Reserved>
+  <HE_BiotechRequired>vaatii Biotechin</HE_BiotechRequired>
+
+</LanguageData>

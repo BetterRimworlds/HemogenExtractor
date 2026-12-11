@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Гемоген: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Скільки гемопаків має тримати колонія. Кнопка спершу показує ціль, а потім скільки їх є зараз.\n\nПоселенці здають кров як відпочинок і віддають цьому перевагу перед іншою радістю, доки ціль не досягнута. Кожен візит дає один пак і гарний настрій на три дні. Повзунок іде від {0} до {1}. Якщо працює більше ніж одна станція крові, ціллю стає найвище значення.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Потрібні гемопаки: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Здати кров</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} {PAWN_gender ? здав : здала} гемопак.</HE_DonatedHemogen>
+  <HE_BedInspect>Ціль крові: {0} гемопаків (у колонії {1}).</HE_BedInspect>
+  <HE_StationInspect>Потрібні гемопаки: {0} (у колонії {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>Не з’єднана з лікарняним ліжком. Постав її впритул до медичного лікарняного ліжка.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>У з’єднаного лікарняного ліжка немає монітора життєвих показників. Здача лишається прихованою, доки до цього ліжка не під’єднають монітор життєвих показників.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>Станція крові без живлення.</HE_StationUnpowered>
+  <HE_BedNotReady>станція крові не готова</HE_BedNotReady>
+  <HE_NotColonist>не поселенець</HE_NotColonist>
+  <HE_TooYoung>надто молодий</HE_TooYoung>
+  <HE_Drafted>у бойовому режимі</HE_Drafted>
+  <HE_CantMove>не може рухатися</HE_CantMove>
+  <HE_CantBleed>не може кровити</HE_CantBleed>
+  <HE_Sanguophage>сангвофаг</HE_Sanguophage>
+  <HE_Hemogenic>гемогенний</HE_Hemogenic>
+  <HE_Deathresting>летаргія</HE_Deathresting>
+  <HE_AlreadyScheduled>вилучення вже призначено</HE_AlreadyScheduled>
+  <HE_NoDoctor>немає вільного лікаря</HE_NoDoctor>
+  <HE_ActiveThreat>на мапі активна загроза</HE_ActiveThreat>
+  <HE_Pregnant>вагітна</HE_Pregnant>
+  <HE_Sick>хворий</HE_Sick>
+  <HE_NeedsTreatment>потрібне лікування</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>Для здачі крові надавати перевагу найменш умілим лікарям</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Спершу обмежує здачу крові на відпочинку лікарями з найнижчою навичкою і розширює коло, якщо вони зайняті. Вимкнення швидше: пропускаються перевірка навички лікарів і періодичні запасні перевірки.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>недостатньо крові</HE_NotEnoughBlood>
+  <HE_Forbidden>заборонено</HE_Forbidden>
+  <HE_BedOccupied>ліжко зайняте</HE_BedOccupied>
+  <HE_BedOwned>зайнято кимось іншим</HE_BedOwned>
+  <HE_QuotaMet>гемопаків достатньо</HE_QuotaMet>
+  <HE_CantReach>не можна дістатися</HE_CantReach>
+  <HE_Reserved>зарезервовано</HE_Reserved>
+  <HE_BiotechRequired>потрібен Biotech</HE_BiotechRequired>
+
+</LanguageData>

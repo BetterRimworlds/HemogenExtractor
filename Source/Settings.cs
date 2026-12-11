@@ -6,7 +6,7 @@
  *   GPG Fingerprint: D8EA 6E4D 5952 159D 7759  2BB4 EEB6 CE72 F441 EC41
  *   https://github.com/BetterRimworlds/BetterRimworlds.HemogenExtractor
  *
- * This file is licensed under the MIT License.
+ * This file is licensed under the Creative Commons No-Derivations v4.0 License.
  */
 
 using UnityEngine;
@@ -16,11 +16,11 @@ namespace BetterRimworlds.HemogenExtractor;
 
 public class Settings : ModSettings
 {
-    public bool debugMode = false;
+    public bool preferLeastSkilledDoctor = true;
 
     public override void ExposeData()
     {
-        Scribe_Values.Look(ref debugMode, "brw.BetterRimworlds.HemogenExtractor.debugMode", false);
+        Scribe_Values.Look(ref preferLeastSkilledDoctor, "brw.BetterRimworlds.HemogenExtractor.preferLeastSkilledDoctor", true);
     }
 
     public void DoSettingsWindowContents(Rect inRect)
@@ -28,10 +28,11 @@ public class Settings : ModSettings
         Listing_Standard listing_Standard = new Listing_Standard();
         listing_Standard.Begin(inRect);
 
-        listing_Standard.CheckboxLabeled("Print debug messages?", ref debugMode);
+        listing_Standard.CheckboxLabeled(
+            "HE_SettingPreferLeastSkilled".Translate(),
+            ref preferLeastSkilledDoctor,
+            "HE_SettingPreferLeastSkilledTooltip".Translate());
 
         listing_Standard.End();
-
-        HemogenExtractor.Settings.debugMode = debugMode;
     }
 }

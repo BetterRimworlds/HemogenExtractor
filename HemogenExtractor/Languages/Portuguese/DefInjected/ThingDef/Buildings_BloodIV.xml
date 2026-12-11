@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>estação de sangue</BloodIVStation.label>
+  <BloodIVStation.description>Uma bomba de sangue à cabeceira que se liga a uma cama de hospital, tal como um monitor de sinais vitais. Os colonos tratam dar sangue aqui como recreação e escolhem-no antes de outras alegrias enquanto a colónia ainda quer sacos. A cama também tem de ter um monitor de sinais vitais ligado e estar definida como cama médica, senão os controlos da doação ficam ocultos.\n\nCada visita agenda uma operação para extrair um saco de hemogénio, realizada por um médico, deixa o dador com perda de sangue grave e melhora o humor durante três dias. Sanguófagos e outros colonos hemogénicos ficam excluídos. Os dadores param quando a colónia tem o número de sacos definido na estação. Se várias estações estiverem a funcionar, vale a definição mais alta. Requer a investigação de cama de hospital, monitor de sinais vitais e descanso mortal.</BloodIVStation.description>
+
+</LanguageData>

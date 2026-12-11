@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Hemogen: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Hvor mange hemogenpakker kolonien skal ha. Knappen viser målet, og deretter hvor mange kolonien har nå.\n\nKolonister gir blod som fritid og foretrekker det fremfor annen glede så lenge målet ikke er nådd. Hvert besøk gir én pakke og godt humør i tre dager. Glidebryteren går fra {0} til {1}. Hvis mer enn én blodstasjon kjører, gjelder den høyeste innstillingen.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Ønskede hemogenpakker: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Gi blod</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} ga en hemogenpakke.</HE_DonatedHemogen>
+  <HE_BedInspect>Blodmål: {0} hemogenpakker (kolonien har {1}).</HE_BedInspect>
+  <HE_StationInspect>Ønskede hemogenpakker: {0} (kolonien har {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>Ikke koblet til en sykeseng. Sett den rett ved siden av en medisinsk sykeseng.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>Den tilkoblede sykesengen har ingen overvåkningsmonitor. Donasjon forblir skjult til en overvåkningsmonitor er koblet til den sengen.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>Blodstasjonen har ikke strøm.</HE_StationUnpowered>
+  <HE_BedNotReady>blodstasjonen er ikke klar</HE_BedNotReady>
+  <HE_NotColonist>ikke en kolonist</HE_NotColonist>
+  <HE_TooYoung>for ung</HE_TooYoung>
+  <HE_Drafted>innkalt</HE_Drafted>
+  <HE_CantMove>kan ikke bevege seg</HE_CantMove>
+  <HE_CantBleed>kan ikke blø</HE_CantBleed>
+  <HE_Sanguophage>sanguofag</HE_Sanguophage>
+  <HE_Hemogenic>hemogenisk</HE_Hemogenic>
+  <HE_Deathresting>i dødshvile</HE_Deathresting>
+  <HE_AlreadyScheduled>uttak er allerede planlagt</HE_AlreadyScheduled>
+  <HE_NoDoctor>ingen lege ledig</HE_NoDoctor>
+  <HE_ActiveThreat>aktiv trussel på kartet</HE_ActiveThreat>
+  <HE_Pregnant>gravid</HE_Pregnant>
+  <HE_Sick>syk</HE_Sick>
+  <HE_NeedsTreatment>trenger behandling</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>Foretrekk de minst øvede legene til blodgivning</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Begrenser fritidsuttak først til legene dine med lavest ferdighet, og utvider om de er opptatt. Å slå det av er raskere, fordi ferdighetssøk og jevnlige reservekontroller hoppes over.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>ikke nok blod</HE_NotEnoughBlood>
+  <HE_Forbidden>forbudt</HE_Forbidden>
+  <HE_BedOccupied>seng opptatt</HE_BedOccupied>
+  <HE_BedOwned>reservert for noen andre</HE_BedOwned>
+  <HE_QuotaMet>nok hemogenpakker</HE_QuotaMet>
+  <HE_CantReach>kan ikke nås</HE_CantReach>
+  <HE_Reserved>reservert</HE_Reserved>
+  <HE_BiotechRequired>krever Biotech</HE_BiotechRequired>
+
+</LanguageData>

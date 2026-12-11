@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Hemogén: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Koľko hemogénových balíčkov má kolónia držať. Tlačidlo ukazuje cieľ a potom, koľko ich kolónia má teraz.\n\nKolonisti darujú krv ako zábavu a uprednostnia ju pred inou radosťou, kým cieľ nie je splnený. Každá návšteva dá jeden balíček a dobrú náladu na tri dni. Posuvník ide od {0} do {1}. Ak beží viac ako jedna krvná stanica, platí najvyššie nastavenie.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Požadované hemogénové balíčky: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Darovať krv</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} {PAWN_gender ? daroval : darovala} hemogénový balíček.</HE_DonatedHemogen>
+  <HE_BedInspect>Cieľ krvi: {0} hemogénových balíčkov (kolónia má {1}).</HE_BedInspect>
+  <HE_StationInspect>Požadované hemogénové balíčky: {0} (kolónia má {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>Nie je prepojená s nemocničnou posteľou. Postav ju priamo vedľa liečebnej nemocničnej postele.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>Prepojená nemocničná posteľ nemá monitor životných funkcií. Darovanie zostane skryté, kým k tej posteli nebude pripojený monitor.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>Krvná stanica nemá energiu.</HE_StationUnpowered>
+  <HE_BedNotReady>krvná stanica nie je pripravená</HE_BedNotReady>
+  <HE_NotColonist>nie je kolonista</HE_NotColonist>
+  <HE_TooYoung>príliš mladý</HE_TooYoung>
+  <HE_Drafted>v bojovom režime</HE_Drafted>
+  <HE_CantMove>nemôže sa hýbať</HE_CantMove>
+  <HE_CantBleed>nemôže krvácať</HE_CantBleed>
+  <HE_Sanguophage>sanguofág</HE_Sanguophage>
+  <HE_Hemogenic>hemogénny</HE_Hemogenic>
+  <HE_Deathresting>mŕtvospí</HE_Deathresting>
+  <HE_AlreadyScheduled>odber je už naplánovaný</HE_AlreadyScheduled>
+  <HE_NoDoctor>žiadny lekár k dispozícii</HE_NoDoctor>
+  <HE_ActiveThreat>aktívna hrozba na mape</HE_ActiveThreat>
+  <HE_Pregnant>tehotná</HE_Pregnant>
+  <HE_Sick>chorý</HE_Sick>
+  <HE_NeedsTreatment>potrebuje liečbu</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>Pri darovaní krvi uprednostni najmenej zručných lekárov</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Rekreačné odbery najprv obmedzí na lekárov s najnižšou zručnosťou a rozsah rozšíri, keď sú zaneprázdnení. Vypnutie je rýchlejšie, lebo preskočí prehliadanie zručností lekárov a pravidelné záložné kontroly.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>nedostatok krvi</HE_NotEnoughBlood>
+  <HE_Forbidden>zakázaný</HE_Forbidden>
+  <HE_BedOccupied>posteľ obsadená</HE_BedOccupied>
+  <HE_BedOwned>rezervované pre niekoho iného</HE_BedOwned>
+  <HE_QuotaMet>hemogénových balíčkov je dosť</HE_QuotaMet>
+  <HE_CantReach>nedostupné</HE_CantReach>
+  <HE_Reserved>rezervované</HE_Reserved>
+  <HE_BiotechRequired>vyžaduje Biotech</HE_BiotechRequired>
+
+</LanguageData>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Hémogène : {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Combien de packs d'hémogène la colonie doit conserver. Le bouton montre d'abord l'objectif, puis combien la colonie en a maintenant.\n\nLes colons donnent leur sang comme loisir et le préfèrent aux autres joies tant que cet objectif n'est pas atteint. Chaque visite donne un pack et une bonne humeur pendant trois jours. Le curseur va de {0} à {1}. Si plusieurs stations de sang fonctionnent, le réglage le plus élevé fait foi.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Packs d'hémogène souhaités : {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Donner son sang</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} a donné un pack d'hémogène.</HE_DonatedHemogen>
+  <HE_BedInspect>Objectif de sang : {0} packs d'hémogène (la colonie en a {1}).</HE_BedInspect>
+  <HE_StationInspect>Packs d'hémogène souhaités : {0} (la colonie en a {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>Non reliée à un lit médicalisé. Place-la juste à côté d'un lit médicalisé réglé pour les soins.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>Le lit médicalisé relié n'a pas de moniteur de signes vitaux. Le don reste caché tant qu'un moniteur de signes vitaux n'est pas relié à ce lit.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>La station de sang n'est pas alimentée.</HE_StationUnpowered>
+  <HE_BedNotReady>station de sang pas prête</HE_BedNotReady>
+  <HE_NotColonist>pas un colon</HE_NotColonist>
+  <HE_TooYoung>trop jeune</HE_TooYoung>
+  <HE_Drafted>mobilisé</HE_Drafted>
+  <HE_CantMove>ne peut pas bouger</HE_CantMove>
+  <HE_CantBleed>ne peut pas saigner</HE_CantBleed>
+  <HE_Sanguophage>sanguophage</HE_Sanguophage>
+  <HE_Hemogenic>hémogénique</HE_Hemogenic>
+  <HE_Deathresting>en repos de la mort</HE_Deathresting>
+  <HE_AlreadyScheduled>extraction déjà prévue</HE_AlreadyScheduled>
+  <HE_NoDoctor>aucun médecin disponible</HE_NoDoctor>
+  <HE_ActiveThreat>menace active sur la carte</HE_ActiveThreat>
+  <HE_Pregnant>enceinte</HE_Pregnant>
+  <HE_Sick>malade</HE_Sick>
+  <HE_NeedsTreatment>a besoin de soins</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>Préférer les médecins les moins qualifiés pour les dons de sang</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Limite d'abord les extractions de loisir à tes médecins les moins compétents, puis élargit la liste s'ils sont occupés. Le désactiver est plus performant, car les analyses de compétence et les vérifications de repli périodiques sont ignorées.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>pas assez de sang</HE_NotEnoughBlood>
+  <HE_Forbidden>interdit</HE_Forbidden>
+  <HE_BedOccupied>lit occupé</HE_BedOccupied>
+  <HE_BedOwned>réservé à quelqu'un d'autre</HE_BedOwned>
+  <HE_QuotaMet>assez de packs d'hémogène</HE_QuotaMet>
+  <HE_CantReach>inaccessible</HE_CantReach>
+  <HE_Reserved>réservé</HE_Reserved>
+  <HE_BiotechRequired>nécessite Biotech</HE_BiotechRequired>
+
+</LanguageData>

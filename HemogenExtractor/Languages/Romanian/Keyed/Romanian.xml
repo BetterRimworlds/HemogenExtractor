@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Hemogen: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Câte pachete de hemogen trebuie să păstreze colonia. Butonul arată ținta, apoi câte are colonia acum.\n\nColoniștii donează sânge ca recreere și îl preferă altor bucurii cât timp ținta nu este atinsă. Fiecare vizită dă un pachet și o dispoziție bună timp de trei zile. Cursorul merge de la {0} la {1}. Dacă funcționează mai multe stații de sânge, contează setarea cea mai mare.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Pachete de hemogen dorite: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Donează sânge</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} a donat un pachet de hemogen.</HE_DonatedHemogen>
+  <HE_BedInspect>Țintă de sânge: {0} pachete de hemogen (colonia are {1}).</HE_BedInspect>
+  <HE_StationInspect>Pachete de hemogen dorite: {0} (colonia are {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>Nu este legată de un pat de spital. Pune-o chiar lângă un pat de spital medical.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>Patul de spital legat nu are monitor de semne vitale. Donația rămâne ascunsă până când un monitor de semne vitale este legat de acel pat.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>Stația de sânge nu are curent.</HE_StationUnpowered>
+  <HE_BedNotReady>stația de sânge nu este gata</HE_BedNotReady>
+  <HE_NotColonist>nu este colonist</HE_NotColonist>
+  <HE_TooYoung>prea tânăr</HE_TooYoung>
+  <HE_Drafted>recrutat</HE_Drafted>
+  <HE_CantMove>nu se poate mișca</HE_CantMove>
+  <HE_CantBleed>nu poate sângera</HE_CantBleed>
+  <HE_Sanguophage>sanguofag</HE_Sanguophage>
+  <HE_Hemogenic>hemogenic</HE_Hemogenic>
+  <HE_Deathresting>în odihnă mortală</HE_Deathresting>
+  <HE_AlreadyScheduled>extracția este deja programată</HE_AlreadyScheduled>
+  <HE_NoDoctor>niciun medic disponibil</HE_NoDoctor>
+  <HE_ActiveThreat>amenințare activă pe hartă</HE_ActiveThreat>
+  <HE_Pregnant>însărcinată</HE_Pregnant>
+  <HE_Sick>bolnav</HE_Sick>
+  <HE_NeedsTreatment>are nevoie de tratament</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>Preferă medicii cel mai puțin pricepuți pentru donările de sânge</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Limitează extracțiile recreative mai întâi la medicii cu cea mai mică îndemânare și lărgește grupul dacă sunt ocupați. Dezactivarea este mai rapidă, pentru că sare peste scanarea îndemânării medicilor și verificările periodice de rezervă.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>nu este destul sânge</HE_NotEnoughBlood>
+  <HE_Forbidden>interzis</HE_Forbidden>
+  <HE_BedOccupied>pat ocupat</HE_BedOccupied>
+  <HE_BedOwned>rezervat pentru altcineva</HE_BedOwned>
+  <HE_QuotaMet>destule pachete de hemogen</HE_QuotaMet>
+  <HE_CantReach>nu se poate ajunge</HE_CantReach>
+  <HE_Reserved>rezervat</HE_Reserved>
+  <HE_BiotechRequired>necesită Biotech</HE_BiotechRequired>
+
+</LanguageData>

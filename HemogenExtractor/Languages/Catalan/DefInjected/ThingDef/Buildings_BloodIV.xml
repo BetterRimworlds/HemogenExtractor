@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>estació de sang</BloodIVStation.label>
+  <BloodIVStation.description>Una bomba de sang de capçalera que s’enllaça a un llit d’hospital, igual que un monitor de constants vitals. Els colons tracten donar sang aquí com a recreació i la trien abans que altres alegries mentre la colònia encara vol bosses. El llit també ha de tenir un monitor de constants vitals enllaçat i ha d’estar configurat com a llit mèdic, o els controls de donació resten ocults.\n\nCada visita programa una operació per extreure una bossa d’hemogen perquè la faci un metge, deixa el donant amb una pèrdua de sang greu i li puja l’humor durant tres dies. Els sangòfags i altres colons hemogènics queden exclosos. Els donants s’aturen quan la colònia té el nombre de bosses fixat a l’estació. Si en funcionen diverses, mana el valor més alt. Requereix la recerca de llit d’hospital, monitor de constants vitals i permadescans.</BloodIVStation.description>
+
+</LanguageData>

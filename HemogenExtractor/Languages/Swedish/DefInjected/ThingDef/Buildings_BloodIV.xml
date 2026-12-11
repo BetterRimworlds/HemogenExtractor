@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>blodstation</BloodIVStation.label>
+  <BloodIVStation.description>En blodpump vid sängen som kopplas till en sjukhussäng på samma sätt som en vitalparametersensor. Kolonister behandlar blodgivning här som rekreation och väljer den före annan glädje medan kolonin fortfarande vill ha paket. Sängen måste också ha en kopplad vitalparametersensor och vara inställd som sjukhussäng, annars förblir donationskontrollerna dolda.\n\nVarje besök schemalägger en operation för att ta ut ett hemogenpaket, utförd av en läkare, lämnar givaren med svår blodförlust och höjer humöret i tre dagar. Sanguofager och andra hemogeniska kolonister är undantagna. Givare slutar när kolonin har det antal paket som är inställt på stationen. Om flera stationer är igång gäller den högsta inställningen. Kräver forskning om sjukhussäng, vitalparametersensor och dödssömn.</BloodIVStation.description>
+
+</LanguageData>

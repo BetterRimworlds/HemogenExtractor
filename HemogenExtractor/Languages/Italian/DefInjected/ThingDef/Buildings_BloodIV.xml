@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>stazione del sangue</BloodIVStation.label>
+  <BloodIVStation.description>Una pompa del sangue accanto al letto che si collega a un letto d'ospedale, come fa un monitor dei parametri vitali. I coloni considerano donare il sangue qui uno svago e lo scelgono prima di altre gioie finché la colonia vuole ancora pacchetti. Il letto deve avere anche un monitor dei parametri vitali collegato ed essere impostato come letto medico, altrimenti i comandi di donazione restano nascosti.\n\nOgni visita programma l'operazione per estrarre il pacchetto di emogeno, eseguita da un medico, lascia il donatore con una grave perdita di sangue e ne solleva l'umore per tre giorni. I sanguofagi e gli altri coloni emogenici sono esclusi. I donatori si fermano quando la colonia ha il numero di pacchetti impostato sulla stazione. Se ne funzionano diverse, vale l'impostazione più alta. Richiede le ricerche letto d'ospedale, monitor dei parametri vitali e riposo mortale.</BloodIVStation.description>
+
+</LanguageData>

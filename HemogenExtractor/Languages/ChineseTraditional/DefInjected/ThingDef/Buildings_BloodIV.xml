@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>血液輸液站</BloodIVStation.label>
+  <BloodIVStation.description>一台床邊血泵，連接醫療床的方式與生命體徵檢測器相同。在殖民地仍需要血原包時，殖民者會把在這裡獻血當作娛樂，並優先於其他娛樂。該床還必須連有生命體徵檢測器，並且設為醫療床，否則獻血控制會保持隱藏。\n\n每次使用都會為醫生安排一次抽取血原包手術，使獻血者嚴重失血，並在三天內提升心情。噬血者和其他血原性殖民者會被排除。當殖民地擁有的血原包達到輸液站設定的數量後，獻血就會停止。若多台輸液站同時運作，以最高的設定為目標。需要研究醫療床、生命體徵監測器與絕息。</BloodIVStation.description>
+
+</LanguageData>

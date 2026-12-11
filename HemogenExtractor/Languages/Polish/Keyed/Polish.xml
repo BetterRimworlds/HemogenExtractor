@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Hemogen: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Ile pakietów hemogenu ma trzymać kolonia. Przycisk pokazuje najpierw cel, a potem ile kolonia ma teraz.\n\nKoloniści oddają krew jako rozrywkę i wolą ją od innej radości, dopóki cel nie jest spełniony. Każda wizyta daje jeden pakiet i dobry nastrój na trzy dni. Suwak idzie od {0} do {1}. Jeśli działa więcej niż jedna stacja krwi, obowiązuje najwyższe ustawienie.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Pożądane pakiety hemogenu: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Oddaj krew</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} {PAWN_gender ? oddał : oddała} pakiet hemogenu.</HE_DonatedHemogen>
+  <HE_BedInspect>Cel krwi: {0} pakietów hemogenu (kolonia ma {1}).</HE_BedInspect>
+  <HE_StationInspect>Pożądane pakiety hemogenu: {0} (kolonia ma {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>Niepołączona z łóżkiem szpitalnym. Postaw ją tuż obok medycznego łóżka szpitalnego.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>Połączone łóżko szpitalne nie ma monitora funkcji życiowych. Donacja pozostaje ukryta, dopóki do tego łóżka nie zostanie podłączony monitor funkcji życiowych.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>Stacja krwi nie ma zasilania.</HE_StationUnpowered>
+  <HE_BedNotReady>stacja krwi niegotowa</HE_BedNotReady>
+  <HE_NotColonist>to nie kolonista</HE_NotColonist>
+  <HE_TooYoung>zbyt młody</HE_TooYoung>
+  <HE_Drafted>w trybie bojowym</HE_Drafted>
+  <HE_CantMove>nie może się ruszyć</HE_CantMove>
+  <HE_CantBleed>nie może krwawić</HE_CantBleed>
+  <HE_Sanguophage>sanguofag</HE_Sanguophage>
+  <HE_Hemogenic>hemogeniczny</HE_Hemogenic>
+  <HE_Deathresting>w stanie anabiozy</HE_Deathresting>
+  <HE_AlreadyScheduled>pobranie już zaplanowane</HE_AlreadyScheduled>
+  <HE_NoDoctor>brak dostępnego lekarza</HE_NoDoctor>
+  <HE_ActiveThreat>aktywne zagrożenie na mapie</HE_ActiveThreat>
+  <HE_Pregnant>w ciąży</HE_Pregnant>
+  <HE_Sick>chory</HE_Sick>
+  <HE_NeedsTreatment>potrzebuje leczenia</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>Przy oddawaniu krwi preferuj najmniej wykwalifikowanych lekarzy</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Ogranicza rekreacyjne pobrania najpierw do lekarzy o najniższej umiejętności i poszerza zakres, gdy są zajęci. Wyłączenie jest wydajniejsze, bo pomija skanowanie umiejętności lekarzy i okresowe kontrole zapasowe.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>za mało krwi</HE_NotEnoughBlood>
+  <HE_Forbidden>zakazano</HE_Forbidden>
+  <HE_BedOccupied>łóżko zajęte</HE_BedOccupied>
+  <HE_BedOwned>zarezerwowane dla kogoś innego</HE_BedOwned>
+  <HE_QuotaMet>wystarczająco pakietów hemogenu</HE_QuotaMet>
+  <HE_CantReach>nie można dotrzeć</HE_CantReach>
+  <HE_Reserved>zarezerwowane</HE_Reserved>
+  <HE_BiotechRequired>wymaga Biotech</HE_BiotechRequired>
+
+</LanguageData>

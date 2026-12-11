@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>station de sang</BloodIVStation.label>
+  <BloodIVStation.description>Une pompe à sang de chevet qui se relie à un lit médicalisé, de la même façon qu'un moniteur de signes vitaux. Les colons considèrent donner leur sang ici comme un loisir et le choisissent avant les autres joies tant que la colonie veut encore des packs. Le lit doit aussi avoir un moniteur de signes vitaux relié, et être réglé comme lit médical, sinon les commandes de don restent cachées.\n\nChaque visite programme une opération pour extraire un pack d'hémogène, réalisée par un médecin, laisse le donneur avec une perte de sang grave et remonte son humeur pendant trois jours. Les sanguophages et les autres colons hémogéniques sont exclus. Les dons cessent une fois que la colonie a le nombre de packs réglé sur la station. Si plusieurs stations fonctionnent, le réglage le plus élevé fait foi. Nécessite les recherches lits médicaux, moniteur de signes vitaux et repos de la mort.</BloodIVStation.description>
+
+</LanguageData>

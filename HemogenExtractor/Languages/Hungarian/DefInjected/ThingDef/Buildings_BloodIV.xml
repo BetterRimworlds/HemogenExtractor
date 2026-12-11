@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>vérállomás</BloodIVStation.label>
+  <BloodIVStation.description>Ágy melletti vérpumpa, amely ugyanúgy kapcsolódik egy betegágyhoz, mint egy életfunkció monitor. A telepesek itt a véradást pihenésnek tekintik, és más öröm elé helyezik, amíg a kolónia még csomagokat akar. Az ágyhoz életfunkció monitornak is kapcsolódnia kell, és gyógyászati ágynak kell lennie, különben a véradás vezérlői rejtve maradnak.\n\nMinden látogatás hemogéncsomag kinyerését ütemezi egy orvosnak, súlyos vérveszteséget hagy a donoron, és három napig emeli a hangulatát. A vérivók és a többi hemogén telepes ki van zárva. A donorok abbahagyják, amikor a kolóniának megvan az állomáson beállított számú csomagja. Ha több állomás működik, a legmagasabb beállítás a cél. A kórházi ágy, az életfunkció monitor és a mélyalvás kutatása kell hozzá.</BloodIVStation.description>
+
+</LanguageData>

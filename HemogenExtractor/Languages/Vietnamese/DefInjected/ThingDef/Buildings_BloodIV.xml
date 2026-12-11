@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>trạm máu</BloodIVStation.label>
+  <BloodIVStation.description>Máy bơm máu đầu giường, nối với giường y tế theo cách giống điện tâm đồ. Khi thuộc địa vẫn cần gói, dân thuộc địa coi việc hiến máu ở đây là giải trí và chọn nó trước các niềm vui khác. Giường cũng phải có điện tâm đồ nối vào và được đặt làm giường chữa trị, nếu không các điều khiển hiến máu vẫn ẩn.\n\nMỗi lần sử dụng sẽ xếp một ca chiết xuất gói hemogen để bác sĩ thực hiện, khiến người hiến mất máu nặng và nâng tâm trạng trong ba ngày. Sanguophage và những dân thuộc địa tạo máu khác bị loại. Việc hiến dừng khi thuộc địa có đủ số gói đặt trên trạm. Nếu nhiều trạm đang chạy, mức cao nhất là mục tiêu. Cần nghiên cứu giường bệnh, máy điện tâm đồ và nghỉ tử.</BloodIVStation.description>
+
+</LanguageData>

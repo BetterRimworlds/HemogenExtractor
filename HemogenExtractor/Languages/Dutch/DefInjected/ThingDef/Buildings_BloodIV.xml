@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>bloedstation</BloodIVStation.label>
+  <BloodIVStation.description>Een bloedpomp naast het bed die aan een ziekenbed koppelt, op dezelfde manier als een patiëntmonitor. Kolonisten zien bloed doneren hier als ontspanning en kiezen het vóór ander plezier zolang de kolonie nog pakketten wil. Het bed moet ook een gekoppelde patiëntmonitor hebben en als medisch bed zijn ingesteld, anders blijven de donatieknoppen verborgen.\n\nElk bezoek plant een operatie om een hemogeenpakket af te nemen, uitgevoerd door een arts, laat de donor met ernstig bloedverlies achter en verhoogt drie dagen het humeur. Sanguofagen en andere hemogene kolonisten zijn uitgesloten. Donoren stoppen zodra de kolonie het aantal pakketten heeft dat op het station is ingesteld. Als meerdere stations draaien, geldt de hoogste instelling. Vereist het onderzoek naar ziekenbed, patiëntmonitor en doodsrust.</BloodIVStation.description>
+
+</LanguageData>

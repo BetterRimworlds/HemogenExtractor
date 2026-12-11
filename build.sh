@@ -22,11 +22,6 @@ PRIMARY_RIMWORLD="/rimworld/1.7-steam"
 
 
 function sync_mod() {
-    if [ -d "${MOD}/Languages/Spanish" ]; then
-        rm -rf "${MOD}/Languages/SpanishLatin"
-        cp -avf "${MOD}/Languages/Spanish" "${MOD}/Languages/SpanishLatin"
-    fi
-
     # Copy over the mod directory.
     rsync -a "${MOD}" "${PRIMARY_RIMWORLD}/Mods/"
 

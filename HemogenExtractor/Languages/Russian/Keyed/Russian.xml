@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Гемоген: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Сколько гемоген-пакетов должна держать колония. Кнопка показывает сначала цель, затем сколько их есть сейчас.\n\nПоселенцы сдают кровь как отдых и предпочитают это другим радостям, пока цель не достигнута. Каждый визит даёт один пакет и хорошее настроение на три дня. Ползунок идёт от {0} до {1}. Если работает больше одной станции крови, целью становится наибольшая настройка.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Нужные гемоген-пакеты: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Сдать кровь</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} {PAWN_gender ? сдал : сдала} гемоген-пакет.</HE_DonatedHemogen>
+  <HE_BedInspect>Цель по крови: {0} гемоген-пакетов (у колонии {1}).</HE_BedInspect>
+  <HE_StationInspect>Нужные гемоген-пакеты: {0} (у колонии {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>Не соединена с больничной кроватью. Поставьте её вплотную к медицинской больничной кровати.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>У соединённой больничной кровати нет монитора жизненных показателей. Сдача скрыта, пока к этой кровати не подключён монитор жизненных показателей.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>Станция крови обесточена.</HE_StationUnpowered>
+  <HE_BedNotReady>станция крови не готова</HE_BedNotReady>
+  <HE_NotColonist>не поселенец</HE_NotColonist>
+  <HE_TooYoung>слишком молод</HE_TooYoung>
+  <HE_Drafted>в режиме призыва</HE_Drafted>
+  <HE_CantMove>не может двигаться</HE_CantMove>
+  <HE_CantBleed>не может кровоточить</HE_CantBleed>
+  <HE_Sanguophage>гемофаг</HE_Sanguophage>
+  <HE_Hemogenic>гемогенный</HE_Hemogenic>
+  <HE_Deathresting>торпор</HE_Deathresting>
+  <HE_AlreadyScheduled>откачка уже назначена</HE_AlreadyScheduled>
+  <HE_NoDoctor>нет свободного врача</HE_NoDoctor>
+  <HE_ActiveThreat>на карте активная угроза</HE_ActiveThreat>
+  <HE_Pregnant>беременна</HE_Pregnant>
+  <HE_Sick>болен</HE_Sick>
+  <HE_NeedsTreatment>нужно лечение</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>Для сдачи крови предпочитать наименее умелых врачей</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Сначала ограничивает сдачу крови на отдыхе врачами с самым низким навыком и расширяет круг, если они заняты. Выключение быстрее: пропускаются проверка навыка врачей и периодические запасные проверки.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>недостаточно крови</HE_NotEnoughBlood>
+  <HE_Forbidden>запрещено</HE_Forbidden>
+  <HE_BedOccupied>кровать занята</HE_BedOccupied>
+  <HE_BedOwned>занято кем-то другим</HE_BedOwned>
+  <HE_QuotaMet>гемоген-пакетов достаточно</HE_QuotaMet>
+  <HE_CantReach>нельзя добраться</HE_CantReach>
+  <HE_Reserved>зарезервировано</HE_Reserved>
+  <HE_BiotechRequired>нужен Biotech</HE_BiotechRequired>
+
+</LanguageData>

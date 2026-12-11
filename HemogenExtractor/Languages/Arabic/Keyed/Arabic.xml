@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>الهيموجين: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>عدد حزم الهيموجين التي ينبغي أن تحتفظ بها المستعمرة. يُظهر الزر الهدف، ثم ما تملكه المستعمرة الآن.\n\nيتبرع المستعمرون بالدم للترفيه ويفضلونه على المتع الأخرى ما دام هذا الهدف غير متحقق. كل زيارة تمنح حزمة واحدة ومزاجًا جيدًا لثلاثة أيام. يمتد المنزلق من {0} إلى {1}. إذا كانت أكثر من محطة تسريب دم تعمل، فأعلى إعداد هو الهدف.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>حزم الهيموجين المطلوبة: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>التبرع بالدم</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} {PAWN_gender ? تبرع : تبرعت} بحزمة هيموجين.</HE_DonatedHemogen>
+  <HE_BedInspect>هدف التسريب: {0} حزم هيموجين (لدى المستعمرة {1}).</HE_BedInspect>
+  <HE_StationInspect>حزم الهيموجين المطلوبة: {0} (لدى المستعمرة {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>غير مربوطة بسرير مستشفى. ضعها ملاصقة مباشرة لسرير مستشفى طبي.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>سرير المستشفى المربوط بلا جهاز مراقبة للعلامات الحيوية. يبقى التبرع مخفيًا حتى يُربط جهاز مراقبة بذلك السرير.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>محطة تسريب الدم بلا طاقة.</HE_StationUnpowered>
+  <HE_BedNotReady>تسريب الدم غير جاهز</HE_BedNotReady>
+  <HE_NotColonist>ليس مستعمرًا</HE_NotColonist>
+  <HE_TooYoung>أصغر من اللازم</HE_TooYoung>
+  <HE_Drafted>مجنّد</HE_Drafted>
+  <HE_CantMove>لا يستطيع الحركة</HE_CantMove>
+  <HE_CantBleed>لا ينزف</HE_CantBleed>
+  <HE_Sanguophage>سانغوفاج</HE_Sanguophage>
+  <HE_Hemogenic>هيموجيني</HE_Hemogenic>
+  <HE_Deathresting>في سُبات الموت</HE_Deathresting>
+  <HE_AlreadyScheduled>الاستخراج مجدول مسبقًا</HE_AlreadyScheduled>
+  <HE_NoDoctor>لا يوجد طبيب</HE_NoDoctor>
+  <HE_ActiveThreat>تهديد نشط على الخريطة</HE_ActiveThreat>
+  <HE_Pregnant>حامل</HE_Pregnant>
+  <HE_Sick>مريض</HE_Sick>
+  <HE_NeedsTreatment>يحتاج علاجًا</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>تفضيل الأطباء الأقل مهارة للتبرع بالدم</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>يقصر استخراج الدم الترفيهي أولًا على أطبائك الأدنى مهارة، ثم يوسّع النطاق إذا كانوا مشغولين. إيقاف هذا أسرع لأنه يتخطى فحص مهارات الأطباء والفحوصات الاحتياطية الدورية.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>الدم غير كافٍ</HE_NotEnoughBlood>
+  <HE_Forbidden>ممنوع</HE_Forbidden>
+  <HE_BedOccupied>السرير مشغول</HE_BedOccupied>
+  <HE_BedOwned>محجوز لشخص آخر</HE_BedOwned>
+  <HE_QuotaMet>حزم هيموجين كافية</HE_QuotaMet>
+  <HE_CantReach>لا يمكن الوصول</HE_CantReach>
+  <HE_Reserved>محجوز</HE_Reserved>
+  <HE_BiotechRequired>يحتاج Biotech</HE_BiotechRequired>
+
+</LanguageData>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Hemogênio: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Quantos pacotes de hemogênio a colônia deve manter. O botão mostra o alvo e depois quantos a colônia tem agora.\n\nOs colonos doam sangue como recreação e preferem isso a outras alegrias enquanto o alvo não for atingido. Cada visita dá um pacote e um bom humor por três dias. O controle vai de {0} a {1}. Se mais de uma estação de sangue estiver funcionando, vale a configuração mais alta.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Pacotes de hemogênio desejados: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Doar sangue</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} doou um pacote de hemogênio.</HE_DonatedHemogen>
+  <HE_BedInspect>Alvo de sangue: {0} pacotes de hemogênio (a colônia tem {1}).</HE_BedInspect>
+  <HE_StationInspect>Pacotes de hemogênio desejados: {0} (a colônia tem {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>Não está ligada a uma cama de hospital. Coloque-a ao lado de uma cama de hospital médica.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>A cama de hospital ligada não tem monitor de sinais vitais. A doação fica oculta até um monitor de sinais vitais ser ligado a essa cama.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>A estação de sangue está sem energia.</HE_StationUnpowered>
+  <HE_BedNotReady>estação de sangue não pronta</HE_BedNotReady>
+  <HE_NotColonist>não é um colono</HE_NotColonist>
+  <HE_TooYoung>jovem demais</HE_TooYoung>
+  <HE_Drafted>alistado</HE_Drafted>
+  <HE_CantMove>não consegue se mover</HE_CantMove>
+  <HE_CantBleed>não pode sangrar</HE_CantBleed>
+  <HE_Sanguophage>sanguófago</HE_Sanguophage>
+  <HE_Hemogenic>hemogênico</HE_Hemogenic>
+  <HE_Deathresting>descansando mortalmente</HE_Deathresting>
+  <HE_AlreadyScheduled>extração já agendada</HE_AlreadyScheduled>
+  <HE_NoDoctor>nenhum médico disponível</HE_NoDoctor>
+  <HE_ActiveThreat>ameaça ativa no mapa</HE_ActiveThreat>
+  <HE_Pregnant>grávida</HE_Pregnant>
+  <HE_Sick>doente</HE_Sick>
+  <HE_NeedsTreatment>precisa de tratamento</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>Preferir os médicos menos habilidosos para doações de sangue</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Restringe as extrações recreativas primeiro aos seus médicos de menor habilidade e amplia o grupo se eles estiverem ocupados. Desligar isso é mais leve, porque ignora a varredura de habilidade médica e as checagens periódicas de reserva.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>sangue insuficiente</HE_NotEnoughBlood>
+  <HE_Forbidden>proibido</HE_Forbidden>
+  <HE_BedOccupied>cama ocupada</HE_BedOccupied>
+  <HE_BedOwned>reservada para outra pessoa</HE_BedOwned>
+  <HE_QuotaMet>pacotes de hemogênio suficientes</HE_QuotaMet>
+  <HE_CantReach>não é possível alcançar</HE_CantReach>
+  <HE_Reserved>reservado</HE_Reserved>
+  <HE_BiotechRequired>requer Biotech</HE_BiotechRequired>
+
+</LanguageData>

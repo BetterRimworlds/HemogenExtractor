@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Hemojen: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Koloninin tutması gereken hemojen paketi sayısı. Düğme önce hedefi, sonra koloninin şu an kaç paketi olduğunu gösterir.\n\nHedef dolmadığı sürece koloniciler kan bağışını eğlence sayar ve diğer sevinçlerden önce seçer. Her ziyaret bir paket ve üç gün süren iyi bir ruh hali verir. Kaydırıcı {0} ile {1} arasındadır. Birden fazla kan istasyonu çalışıyorsa en yüksek ayar hedef olur.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>İstenen hemojen paketleri: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Kan bağışla</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} bir hemojen paketi bağışladı.</HE_DonatedHemogen>
+  <HE_BedInspect>Kan hedefi: {0} hemojen paketi (kolonide {1} var).</HE_BedInspect>
+  <HE_StationInspect>İstenen hemojen paketleri: {0} (kolonide {1} var).</HE_StationInspect>
+  <HE_NeedHospitalBed>Bir hastane yatağına bağlı değil. Onu tıbbi bir hastane yatağının hemen yanına koy.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>Bağlı hastane yatağının hasta monitörü yok. O yatağa bir hasta monitörü bağlanana kadar bağış gizli kalır.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>Kan istasyonunun gücü yok.</HE_StationUnpowered>
+  <HE_BedNotReady>kan istasyonu hazır değil</HE_BedNotReady>
+  <HE_NotColonist>kolonici değil</HE_NotColonist>
+  <HE_TooYoung>çok genç</HE_TooYoung>
+  <HE_Drafted>çatışma modunda</HE_Drafted>
+  <HE_CantMove>hareket edemiyor</HE_CantMove>
+  <HE_CantBleed>kanayamaz</HE_CantBleed>
+  <HE_Sanguophage>sanguofaj</HE_Sanguophage>
+  <HE_Hemogenic>hemojenik</HE_Hemogenic>
+  <HE_Deathresting>ölüm uykusunda</HE_Deathresting>
+  <HE_AlreadyScheduled>çıkarma zaten planlandı</HE_AlreadyScheduled>
+  <HE_NoDoctor>uygun doktor yok</HE_NoDoctor>
+  <HE_ActiveThreat>haritada etkin tehdit</HE_ActiveThreat>
+  <HE_Pregnant>hamile</HE_Pregnant>
+  <HE_Sick>hasta</HE_Sick>
+  <HE_NeedsTreatment>tedavi gerekiyor</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>Kan bağışı için en az yetenekli doktorları tercih et</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Eğlence amaçlı kan alımını önce en düşük yetenekli doktorlarınla sınırlar ve onlar meşgulse aralığı genişletir. Kapatmak daha hızlıdır; doktor yetenek taraması ve dönemsel yedek kontroller atlanır.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>yeterli kan yok</HE_NotEnoughBlood>
+  <HE_Forbidden>yasak</HE_Forbidden>
+  <HE_BedOccupied>yatak dolu</HE_BedOccupied>
+  <HE_BedOwned>başkası için ayırtılmış</HE_BedOwned>
+  <HE_QuotaMet>yeterli hemojen paketi</HE_QuotaMet>
+  <HE_CantReach>ulaşılamıyor</HE_CantReach>
+  <HE_Reserved>ayırtılmış</HE_Reserved>
+  <HE_BiotechRequired>Biotech gerekli</HE_BiotechRequired>
+
+</LanguageData>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>혈액: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>정착지가 유지할 혈액팩 수. 버튼은 목표를 먼저 보여주고, 이어서 정착지가 지금 가진 수를 보여 준다.\n\n목표가 채워지지 않은 동안 정착민은 헌혈을 오락으로 삼고 다른 즐거움보다 우선한다. 방문할 때마다 팩 하나와 3일간의 좋은 기분을 얻는다. 슬라이더는 {0}에서 {1}까지다. 혈액 스테이션이 둘 이상 작동 중이면 가장 높은 설정이 목표가 된다.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>원하는 혈액팩: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>헌혈</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef}(이)가 혈액팩을 헌혈했다.</HE_DonatedHemogen>
+  <HE_BedInspect>혈액 목표: 혈액팩 {0}개 (정착지 보유 {1}).</HE_BedInspect>
+  <HE_StationInspect>원하는 혈액팩: {0} (정착지 보유 {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>회복 침대에 연결되지 않았다. 의료용 회복 침대 바로 옆에 두어라.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>연결된 회복 침대에 생체신호 모니터가 없다. 그 침대에 생체신호 모니터가 연결될 때까지 헌혈은 숨겨진다.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>혈액 스테이션에 전원이 없다.</HE_StationUnpowered>
+  <HE_BedNotReady>혈액 스테이션이 준비되지 않음</HE_BedNotReady>
+  <HE_NotColonist>정착민이 아님</HE_NotColonist>
+  <HE_TooYoung>너무 어림</HE_TooYoung>
+  <HE_Drafted>소집됨</HE_Drafted>
+  <HE_CantMove>움직일 수 없음</HE_CantMove>
+  <HE_CantBleed>피를 흘릴 수 없음</HE_CantBleed>
+  <HE_Sanguophage>생귀오파지</HE_Sanguophage>
+  <HE_Hemogenic>흡혈성</HE_Hemogenic>
+  <HE_Deathresting>죽음안식 중</HE_Deathresting>
+  <HE_AlreadyScheduled>추출이 이미 예약됨</HE_AlreadyScheduled>
+  <HE_NoDoctor>가용한 의사가 없음</HE_NoDoctor>
+  <HE_ActiveThreat>지도에 활성 위협</HE_ActiveThreat>
+  <HE_Pregnant>임신</HE_Pregnant>
+  <HE_Sick>병듦</HE_Sick>
+  <HE_NeedsTreatment>치료가 필요함</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>헌혈에 숙련이 가장 낮은 의사를 우선</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>오락용 채혈을 먼저 숙련이 가장 낮은 의사로 제한하고, 그들이 바쁘면 범위를 넓힌다. 끄면 의사 숙련 탐색과 주기적인 대체 확인을 건너뛰어 성능이 나아진다.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>혈액이 부족함</HE_NotEnoughBlood>
+  <HE_Forbidden>상호작용 금지됨</HE_Forbidden>
+  <HE_BedOccupied>침대가 사용 중</HE_BedOccupied>
+  <HE_BedOwned>다른 사람을 위해 예약됨</HE_BedOwned>
+  <HE_QuotaMet>혈액팩이 충분함</HE_QuotaMet>
+  <HE_CantReach>도달할 수 없음</HE_CantReach>
+  <HE_Reserved>예약됨</HE_Reserved>
+  <HE_BiotechRequired>Biotech 필요</HE_BiotechRequired>
+
+</LanguageData>

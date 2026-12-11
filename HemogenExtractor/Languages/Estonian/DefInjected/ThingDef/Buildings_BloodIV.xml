@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>verejaam</BloodIVStation.label>
+  <BloodIVStation.description>Voodiäärne verepump, mis ühendub haiglavoodiga samamoodi nagu haiglamonitor. Asunikud võtavad siin vere annetamist vaba aja veetmisena ja eelistavad seda muule rõõmule, kuni koloonia veel pakke tahab. Voodil peab olema ühendatud ka haiglamonitor ja see peab olema seatud meditsiiniliseks voodiks, muidu jäävad annetuse nupud peidetuks.\n\nIga külastus paneb arstile plaani hemogeenipaki võtmise, jätab annetaja raske verekaotusega ja tõstab kolmeks päevaks tuju. Sanguofaagid ja teised hemogeensed asunikud on välistatud. Annetajad lõpetavad, kui koloonial on jaamas seatud arv pakke. Kui töötab mitu jaama, kehtib kõrgeim säte. Nõuab haiglavoodi, haiglamonitori ja surmaune uurimist.</BloodIVStation.description>
+
+</LanguageData>

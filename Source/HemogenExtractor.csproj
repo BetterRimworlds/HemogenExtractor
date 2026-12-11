@@ -7,7 +7,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <LangVersion>10</LangVersion>
 
-    <ProjectGuid>{1484814B-55AC-4088-8779-6AEFF99C3746}</ProjectGuid>
+    <ProjectGuid>{2E85E0B2-01F1-481D-9081-AAE6284FC581}</ProjectGuid>
     <RootNamespace>BetterRimworlds.HemogenExtractor</RootNamespace>
     <AssemblyName>HemogenExtractor</AssemblyName>
 

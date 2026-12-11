@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Hemogen: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Kolik hemogenových balíčků má kolonie držet. Tlačítko ukazuje cíl a potom, kolik jich kolonie má teď.\n\nKolonisté darují krev jako zábavu a dávají jí přednost před jinou radostí, dokud cíl není splněn. Každá návštěva dá jeden balíček a dobrou náladu na tři dny. Posuvník jde od {0} do {1}. Pokud běží víc než jedna krevní stanice, platí nejvyšší nastavení.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Požadované hemogenové balíčky: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Darovat krev</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} {PAWN_gender ? daroval : darovala} hemogenový balíček.</HE_DonatedHemogen>
+  <HE_BedInspect>Cíl krevní stanice: {0} hemogenových balíčků (kolonie má {1}).</HE_BedInspect>
+  <HE_StationInspect>Požadované hemogenové balíčky: {0} (kolonie má {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>Není propojena s nemocničním lůžkem. Postav ji přímo vedle lékařského nemocničního lůžka.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>Propojené nemocniční lůžko nemá monitor životních funkcí. Darování zůstane skryté, dokud k tomu lůžku nebude připojen monitor.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>Krevní stanice nemá energii.</HE_StationUnpowered>
+  <HE_BedNotReady>krevní stanice není připravena</HE_BedNotReady>
+  <HE_NotColonist>není kolonista</HE_NotColonist>
+  <HE_TooYoung>příliš mladý</HE_TooYoung>
+  <HE_Drafted>povolán</HE_Drafted>
+  <HE_CantMove>nemůže se hýbat</HE_CantMove>
+  <HE_CantBleed>nemůže krvácet</HE_CantBleed>
+  <HE_Sanguophage>sanguofág</HE_Sanguophage>
+  <HE_Hemogenic>hemogenik</HE_Hemogenic>
+  <HE_Deathresting>mrtvospí</HE_Deathresting>
+  <HE_AlreadyScheduled>odběr už je naplánován</HE_AlreadyScheduled>
+  <HE_NoDoctor>žádný lékař k dispozici</HE_NoDoctor>
+  <HE_ActiveThreat>aktivní hrozba na mapě</HE_ActiveThreat>
+  <HE_Pregnant>těhotná</HE_Pregnant>
+  <HE_Sick>nemocný</HE_Sick>
+  <HE_NeedsTreatment>potřebuje léčbu</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>U darování krve upřednostnit nejméně zkušené lékaře</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Rekreační odběry nejdřív omezí na lékaře s nejnižší dovedností a rozsah rozšíří, když jsou zaneprázdnění. Vypnutí je výkonnější, protože přeskočí prohlížení dovedností lékařů a pravidelné záložní kontroly.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>nedostatek krve</HE_NotEnoughBlood>
+  <HE_Forbidden>zakázáno</HE_Forbidden>
+  <HE_BedOccupied>lůžko obsazeno</HE_BedOccupied>
+  <HE_BedOwned>rezervováno pro někoho jiného</HE_BedOwned>
+  <HE_QuotaMet>hemogenových balíčků je dost</HE_QuotaMet>
+  <HE_CantReach>nedostupné</HE_CantReach>
+  <HE_Reserved>rezervováno</HE_Reserved>
+  <HE_BiotechRequired>vyžaduje Biotech</HE_BiotechRequired>
+
+</LanguageData>

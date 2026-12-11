@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>krvná stanica</BloodIVStation.label>
+  <BloodIVStation.description>Posteľná krvná pumpa, ktorá sa prepojí s nemocničnou posteľou rovnako ako monitor životných funkcií. Kolonisti berú darovanie krvi tu ako zábavu a dávajú mu prednosť pred inou radosťou, kým kolónia ešte chce balíčky. Posteľ musí mať pripojený aj monitor životných funkcií a musí byť nastavená na liečenie, inak ostanú ovládacie prvky darovania skryté.\n\nKaždá návšteva naplánuje odber hemogénového balíčka, ktorý vykoná lekár, zanechá darcu s ťažkou stratou krvi a na tri dni mu zdvihne náladu. Sanguofágovia a iní hemogénni kolonisti sú vylúčení. Darcovia prestanú, keď má kolónia počet balíčkov nastavený na stanici. Ak beží niekoľko staníc, platí najvyššie nastavenie. Vyžaduje výskum nemocničnej postele, monitora životných funkcií a mŕtvospánku.</BloodIVStation.description>
+
+</LanguageData>

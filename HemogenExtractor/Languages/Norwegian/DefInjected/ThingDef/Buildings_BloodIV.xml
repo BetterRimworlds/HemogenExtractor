@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>blodstasjon</BloodIVStation.label>
+  <BloodIVStation.description>En blodpumpe ved sengen som kobles til en sykeseng på samme måte som en overvåkningsmonitor. Kolonister behandler blodgivning her som fritid og velger den foran annen glede mens kolonien fortsatt vil ha pakker. Sengen må også ha en tilkoblet overvåkningsmonitor og være satt som medisinsk seng, ellers forblir giverkontrollene skjult.\n\nHvert besøk planlegger en operasjon for å ta ut en hemogenpakke, utført av en lege, etterlater giveren med alvorlig blodtap og løfter humøret i tre dager. Sanguofager og andre hemogeniske kolonister er utelukket. Givere stopper når kolonien har antallet pakker som er satt på stasjonen. Hvis flere stasjoner kjører, gjelder den høyeste innstillingen. Krever forskning på sykeseng, overvåkningsmonitor og dødshvile.</BloodIVStation.description>
+
+</LanguageData>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Hemogeen: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Mitu hemogeenipakki koloonia hoidma peaks. Nupp näitab eesmärki ja seejärel, mitu pakki koloonial praegu on.\n\nAsunikud annetavad verd vaba aja veetmisena ja eelistavad seda muule rõõmule, kuni eesmärk on täitmata. Iga külastus annab ühe paki ja hea tuju kolmeks päevaks. Liugur käib vahemikus {0} kuni {1}. Kui töötab rohkem kui üks verejaam, kehtib kõrgeim säte.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Soovitud hemogeenipakid: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Anneta verd</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} annetas hemogeenipaki.</HE_DonatedHemogen>
+  <HE_BedInspect>Vere eesmärk: {0} hemogeenipakki (koloonial on {1}).</HE_BedInspect>
+  <HE_StationInspect>Soovitud hemogeenipakid: {0} (koloonial on {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>Pole haiglavoodiga ühendatud. Paiguta see otse meditsiinilise haiglavoodi kõrvale.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>Ühendatud haiglavoodil pole haiglamonitori. Annetus jääb peidetuks, kuni selle voodiga ühendatakse haiglamonitor.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>Verejaamal pole voolu.</HE_StationUnpowered>
+  <HE_BedNotReady>verejaam pole valmis</HE_BedNotReady>
+  <HE_NotColonist>pole asunik</HE_NotColonist>
+  <HE_TooYoung>liiga noor</HE_TooYoung>
+  <HE_Drafted>võitluses</HE_Drafted>
+  <HE_CantMove>ei saa liikuda</HE_CantMove>
+  <HE_CantBleed>ei saa veritseda</HE_CantBleed>
+  <HE_Sanguophage>sanguofaag</HE_Sanguophage>
+  <HE_Hemogenic>hemogeenne</HE_Hemogenic>
+  <HE_Deathresting>surmaunes</HE_Deathresting>
+  <HE_AlreadyScheduled>võtt on juba plaanitud</HE_AlreadyScheduled>
+  <HE_NoDoctor>arsti pole saadaval</HE_NoDoctor>
+  <HE_ActiveThreat>kaardil on aktiivne oht</HE_ActiveThreat>
+  <HE_Pregnant>rase</HE_Pregnant>
+  <HE_Sick>haige</HE_Sick>
+  <HE_NeedsTreatment>vajab ravi</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>Eelista vereannetusel kõige vähem osavaid arste</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Piirab puhkeaja verevõtud esmalt sinu madalaima oskusega arstidele ja laiendab valikut, kui nad on hõivatud. Välja lülitamine on kiirem, sest arstide oskuste läbivaatus ja perioodilised varukontrollid jäävad vahele.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>verd pole piisavalt</HE_NotEnoughBlood>
+  <HE_Forbidden>keelatud</HE_Forbidden>
+  <HE_BedOccupied>voodi on hõivatud</HE_BedOccupied>
+  <HE_BedOwned>reserveeritud kellelegi teisele</HE_BedOwned>
+  <HE_QuotaMet>hemogeenipakke on piisavalt</HE_QuotaMet>
+  <HE_CantReach>ei pääse ligi</HE_CantReach>
+  <HE_Reserved>reserveeritud</HE_Reserved>
+  <HE_BiotechRequired>vajab Biotechit</HE_BiotechRequired>
+
+</LanguageData>

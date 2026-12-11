@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>blodstation</BloodIVStation.label>
+  <BloodIVStation.description>En blodpumpe ved sengen, der forbindes til en hospitalsseng på samme måde som en livstegns monitor. Kolonister behandler bloddonation her som fritid og vælger den foran anden glæde, mens kolonien stadig vil have pakker. Sengen skal også have en forbundet livstegns monitor og være sat som medicinsk seng, ellers forbliver donationsknapperne skjult.\n\nHvert besøg planlægger en operation, der udtrækker en hæmogenpakke, som en læge udfører, efterlader donoren med alvorligt blodtab og løfter humøret i tre dage. Sanguofager og andre hæmogeniske kolonister er udelukket. Donorer stopper, når kolonien har det antal pakker, der er sat på stationen. Hvis flere stationer kører, gælder den højeste indstilling. Kræver forskning i hospitalsseng, patientmonitor og dødshvile.</BloodIVStation.description>
+
+</LanguageData>

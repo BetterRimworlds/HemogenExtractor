@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Hemogen: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Hur många hemogenpaket kolonin ska ha. Knappen visar målet och sedan hur många kolonin har nu.\n\nKolonisterna ger blod som rekreation och föredrar det framför annan glädje så länge målet inte är nått. Varje besök ger ett paket och bra humör i tre dagar. Reglaget går från {0} till {1}. Om mer än en blodstation är igång gäller den högsta inställningen.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Önskade hemogenpaket: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Ge blod</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} gav ett hemogenpaket.</HE_DonatedHemogen>
+  <HE_BedInspect>Blodmål: {0} hemogenpaket (kolonin har {1}).</HE_BedInspect>
+  <HE_StationInspect>Önskade hemogenpaket: {0} (kolonin har {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>Inte kopplad till en sjukhussäng. Placera den direkt intill en medicinsk sjukhussäng.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>Den kopplade sjukhussängen har ingen vitalparametersensor. Donationen förblir dold tills en vitalparametersensor är kopplad till den sängen.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>Blodstationen saknar ström.</HE_StationUnpowered>
+  <HE_BedNotReady>blodstationen är inte redo</HE_BedNotReady>
+  <HE_NotColonist>inte en kolonist</HE_NotColonist>
+  <HE_TooYoung>för ung</HE_TooYoung>
+  <HE_Drafted>kommenderad</HE_Drafted>
+  <HE_CantMove>kan inte röra sig</HE_CantMove>
+  <HE_CantBleed>kan inte blöda</HE_CantBleed>
+  <HE_Sanguophage>sanguofag</HE_Sanguophage>
+  <HE_Hemogenic>hemogenisk</HE_Hemogenic>
+  <HE_Deathresting>i dödssömn</HE_Deathresting>
+  <HE_AlreadyScheduled>uttag redan planerat</HE_AlreadyScheduled>
+  <HE_NoDoctor>ingen läkare ledig</HE_NoDoctor>
+  <HE_ActiveThreat>aktivt hot på kartan</HE_ActiveThreat>
+  <HE_Pregnant>gravid</HE_Pregnant>
+  <HE_Sick>sjuk</HE_Sick>
+  <HE_NeedsTreatment>behöver behandling</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>Föredra de minst skickliga läkarna för blodgivning</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Begränsar fritidsuttag först till dina läkare med lägst färdighet och vidgar kretsen om de är upptagna. Att stänga av är snabbare, eftersom färdighetssökningar och regelbundna reservkontroller hoppas över.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>inte tillräckligt med blod</HE_NotEnoughBlood>
+  <HE_Forbidden>förbjuden</HE_Forbidden>
+  <HE_BedOccupied>säng upptagen</HE_BedOccupied>
+  <HE_BedOwned>reserverad av någon annan</HE_BedOwned>
+  <HE_QuotaMet>tillräckligt med hemogenpaket</HE_QuotaMet>
+  <HE_CantReach>kan inte nås</HE_CantReach>
+  <HE_Reserved>reserverad</HE_Reserved>
+  <HE_BiotechRequired>kräver Biotech</HE_BiotechRequired>
+
+</LanguageData>

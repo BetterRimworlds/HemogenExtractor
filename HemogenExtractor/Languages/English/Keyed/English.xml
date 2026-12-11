@@ -1,3 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+
+  <HE_DesiredPacksLabel>Hemogen: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>How many hemogen packs the colony should keep. The button shows the target, then how many the colony has now.\n\nColonists donate blood as recreation and prefer it to other joy while this target is unmet. Each visit gives one pack and a good mood for three days. The slider runs from {0} to {1}. If more than one blood IV station is running, the highest setting is the target.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Desired hemogen packs: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Donate blood</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} donated a hemogen pack.</HE_DonatedHemogen>
+  <HE_BedInspect>Blood IV target: {0} hemogen packs (colony has {1}).</HE_BedInspect>
+  <HE_StationInspect>Desired hemogen packs: {0} (colony has {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>Not linked to a hospital bed. Place it directly beside a medical hospital bed.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>Linked hospital bed has no vitals monitor. Donation stays hidden until a vitals monitor is linked to that bed.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>Blood IV station is unpowered.</HE_StationUnpowered>
+  <HE_BedNotReady>blood IV not ready</HE_BedNotReady>
+  <HE_NotColonist>not a colonist</HE_NotColonist>
+  <HE_TooYoung>too young</HE_TooYoung>
+  <HE_Drafted>drafted</HE_Drafted>
+  <HE_CantMove>can't move</HE_CantMove>
+  <HE_CantBleed>can't bleed</HE_CantBleed>
+  <HE_Sanguophage>sanguophage</HE_Sanguophage>
+  <HE_Hemogenic>hemogenic</HE_Hemogenic>
+  <HE_Deathresting>deathresting</HE_Deathresting>
+  <HE_AlreadyScheduled>extraction already scheduled</HE_AlreadyScheduled>
+  <HE_NoDoctor>no doctor available</HE_NoDoctor>
+  <HE_ActiveThreat>active threat on map</HE_ActiveThreat>
+  <HE_Pregnant>pregnant</HE_Pregnant>
+  <HE_Sick>sick</HE_Sick>
+  <HE_NeedsTreatment>needs treatment</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>Prefer least-skilled doctors for blood donations</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Restricts recreational blood extractions to your lowest-skill doctors first, widening over time if they are busy. Disabling this is more performant because it skips doctor-skill scans and periodic fallback checks.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>not enough blood</HE_NotEnoughBlood>
+  <HE_Forbidden>forbidden</HE_Forbidden>
+  <HE_BedOccupied>bed occupied</HE_BedOccupied>
+  <HE_BedOwned>reserved for someone else</HE_BedOwned>
+  <HE_QuotaMet>enough hemogen packs</HE_QuotaMet>
+  <HE_CantReach>can't reach</HE_CantReach>
+  <HE_Reserved>reserved</HE_Reserved>
+  <HE_BiotechRequired>needs Biotech</HE_BiotechRequired>
+
 </LanguageData>

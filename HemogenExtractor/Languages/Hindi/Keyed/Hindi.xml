@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>हेमोजेन: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>कॉलोनी को कितने हेमोजेन पैक रखने चाहिए। बटन पहले लक्ष्य दिखाता है, फिर कॉलोनी के पास अभी कितने हैं।\n\nलक्ष्य पूरा न होने तक उपनिवेशी खून दान को मनोरंजन मानते हैं और इसे दूसरी खुशियों से पहले चुनते हैं। हर बार एक पैक मिलता है और तीन दिन तक अच्छा मूड रहता है। स्लाइडर {0} से {1} तक जाता है। अगर एक से अधिक रक्त स्टेशन चल रहे हों, तो सबसे ऊँची सेटिंग लक्ष्य होती है।</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>चाहिए हेमोजेन पैक: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>खून दान करें</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} ने एक हेमोजेन पैक दान किया।</HE_DonatedHemogen>
+  <HE_BedInspect>रक्त लक्ष्य: {0} हेमोजेन पैक (कॉलोनी के पास {1})।</HE_BedInspect>
+  <HE_StationInspect>चाहिए हेमोजेन पैक: {0} (कॉलोनी के पास {1})।</HE_StationInspect>
+  <HE_NeedHospitalBed>अस्पताल के बिस्तर से जुड़ा नहीं है। इसे सीधे एक चिकित्सकीय अस्पताल-बिस्तर के बगल में रखें।</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>जुड़े अस्पताल-बिस्तर पर वाइटल मॉनिटर नहीं है। जब तक उस बिस्तर से वाइटल मॉनिटर न जुड़े, दान छिपा रहेगा।</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>रक्त स्टेशन में बिजली नहीं है।</HE_StationUnpowered>
+  <HE_BedNotReady>रक्त स्टेशन तैयार नहीं</HE_BedNotReady>
+  <HE_NotColonist>उपनिवेशी नहीं</HE_NotColonist>
+  <HE_TooYoung>बहुत छोटा</HE_TooYoung>
+  <HE_Drafted>भर्ती में</HE_Drafted>
+  <HE_CantMove>हिल नहीं सकता</HE_CantMove>
+  <HE_CantBleed>खून नहीं बह सकता</HE_CantBleed>
+  <HE_Sanguophage>सैंगोफेज</HE_Sanguophage>
+  <HE_Hemogenic>हेमोजेनिक</HE_Hemogenic>
+  <HE_Deathresting>मृत्यु-निद्रा में</HE_Deathresting>
+  <HE_AlreadyScheduled>निष्कर्षण पहले से निर्धारित</HE_AlreadyScheduled>
+  <HE_NoDoctor>कोई डॉक्टर उपलब्ध नहीं</HE_NoDoctor>
+  <HE_ActiveThreat>नक्शे पर सक्रिय खतरा</HE_ActiveThreat>
+  <HE_Pregnant>गर्भवती</HE_Pregnant>
+  <HE_Sick>बीमार</HE_Sick>
+  <HE_NeedsTreatment>इलाज चाहिए</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>खून दान के लिए सबसे कम कुशल डॉक्टरों को प्राथमिकता दें</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>मनोरंजन के लिए खून निकालना पहले आपके सबसे कम कुशल डॉक्टरों तक सीमित रहता है, और वे व्यस्त हों तो दायरा बढ़ता है। इसे बंद करना तेज़ है, क्योंकि डॉक्टर-कौशल की जाँच और समय-समय की अतिरिक्त जाँच छूट जाती है।</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>खून पर्याप्त नहीं</HE_NotEnoughBlood>
+  <HE_Forbidden>वर्जित</HE_Forbidden>
+  <HE_BedOccupied>बिस्तर भरा है</HE_BedOccupied>
+  <HE_BedOwned>किसी और के लिए आरक्षित</HE_BedOwned>
+  <HE_QuotaMet>हेमोजेन पैक पर्याप्त हैं</HE_QuotaMet>
+  <HE_CantReach>पहुँच नहीं सकते</HE_CantReach>
+  <HE_Reserved>आरक्षित</HE_Reserved>
+  <HE_BiotechRequired>Biotech चाहिए</HE_BiotechRequired>
+
+</LanguageData>

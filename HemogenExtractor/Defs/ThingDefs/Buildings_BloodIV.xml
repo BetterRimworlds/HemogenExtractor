@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>BloodIVStation</defName>
+    <label>blood IV station</label>
+    <description>A bedside blood pump that links to a hospital bed, the same way a vitals monitor does. Colonists treat donating blood here as recreation, and they pick it ahead of other joy while the colony still wants packs. The bed must also have a vitals monitor linked, and it must be set as a medical bed, or the donation controls stay hidden.\n\nEach visit schedules an extract hemogen pack operation for a doctor to perform, leaves the donor with severe blood loss, and lifts their mood for three days. Sanguophages and other hemogenic colonists are excluded. Donors stop once the colony has the number of packs set on the station. If several stations are running, the highest setting is the target. Requires the Hospital bed, Vitals monitor, and Deathrest research.</description>
+    <graphicData>
+      <texPath>Things/Building/BloodIVStation</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(1.15, 1.15)</drawSize>
+      <shadowData>
+        <volume>(0.45, 0.35, 0.45)</volume>
+      </shadowData>
+    </graphicData>
+    <uiIconScale>0.9</uiIconScale>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.2</fillPercent>
+    <pathCost>30</pathCost>
+    <rotatable>false</rotatable>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>4000</WorkToBuild>
+      <Mass>18</Mass>
+      <Flammability>0.6</Flammability>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <researchPrerequisites>
+      <li>HospitalBed</li>
+      <li>VitalsMonitor</li>
+      <li>Deathrest</li>
+    </researchPrerequisites>
+    <designationCategory>Misc</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+      <joyKind>DonatingBlood</joyKind>
+    </building>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <shortCircuitInRain>true</shortCircuitInRain>
+        <basePowerConsumption>50</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Facility">
+        <maxSimultaneous>1</maxSimultaneous>
+        <mustBePlacedAdjacent>true</mustBePlacedAdjacent>
+        <canLinkToMedBedsOnly>true</canLinkToMedBedsOnly>
+      </li>
+      <li Class="BetterRimworlds.HemogenExtractor.CompProperties_BloodIVStation"/>
+    </comps>
+    <placeWorkers>
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+    </placeWorkers>
+  </ThingDef>
+
+</Defs>

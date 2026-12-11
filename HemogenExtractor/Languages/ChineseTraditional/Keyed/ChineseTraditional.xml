@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>血原：{0}（{1}）</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>殖民地應保留多少血原包。按鈕先顯示目標，再顯示殖民地目前擁有的數量。\n\n在目標未達成時，殖民者會把獻血當作娛樂，並優先於其他娛樂。每次獻血獲得一個血原包，以及持續三天的好心情。滑桿範圍是 {0} 到 {1}。若有多台血液輸液站在運作，以最高的設定為目標。</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>所需血原包：{0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>獻血</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef}獻出了一個血原包。</HE_DonatedHemogen>
+  <HE_BedInspect>血液輸液目標：{0} 個血原包（殖民地現有 {1}）。</HE_BedInspect>
+  <HE_StationInspect>所需血原包：{0}（殖民地現有 {1}）。</HE_StationInspect>
+  <HE_NeedHospitalBed>未連接到醫療床。請把它緊鄰一張醫療用醫療床放置。</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>連接的醫療床沒有生命體徵檢測器。在該床連上生命體徵檢測器之前，獻血操作保持隱藏。</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>血液輸液站沒有供電。</HE_StationUnpowered>
+  <HE_BedNotReady>血液輸液未就緒</HE_BedNotReady>
+  <HE_NotColonist>不是殖民者</HE_NotColonist>
+  <HE_TooYoung>太年幼</HE_TooYoung>
+  <HE_Drafted>已徵召</HE_Drafted>
+  <HE_CantMove>無法移動</HE_CantMove>
+  <HE_CantBleed>不會流血</HE_CantBleed>
+  <HE_Sanguophage>噬血者</HE_Sanguophage>
+  <HE_Hemogenic>血原性</HE_Hemogenic>
+  <HE_Deathresting>絕息中</HE_Deathresting>
+  <HE_AlreadyScheduled>抽取已排程</HE_AlreadyScheduled>
+  <HE_NoDoctor>沒有可用的醫生</HE_NoDoctor>
+  <HE_ActiveThreat>地圖上有活躍威脅</HE_ActiveThreat>
+  <HE_Pregnant>懷孕</HE_Pregnant>
+  <HE_Sick>生病</HE_Sick>
+  <HE_NeedsTreatment>需要治療</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>獻血優先使用技能最低的醫生</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>娛樂性抽血會先限定給你技能最低的醫生，若他們忙碌再逐步放寬。關閉此項更省效能，因為會略過醫生技能掃描和定期的後援檢查。</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>血液不足</HE_NotEnoughBlood>
+  <HE_Forbidden>禁止的</HE_Forbidden>
+  <HE_BedOccupied>床被占用</HE_BedOccupied>
+  <HE_BedOwned>已預留給其他人</HE_BedOwned>
+  <HE_QuotaMet>血原包已足夠</HE_QuotaMet>
+  <HE_CantReach>無法到達</HE_CantReach>
+  <HE_Reserved>已被預留</HE_Reserved>
+  <HE_BiotechRequired>需要生物科技</HE_BiotechRequired>
+
+</LanguageData>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Hemogén: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Hány hemogéncsomagot tartson a kolónia. A gomb először a célt mutatja, aztán hogy jelenleg mennyi van.\n\nA telepesek pihenésként vért adnak, és más öröm elé helyezik, amíg a cél nincs meg. Minden látogatás egy csomagot és három napos jó hangulatot ad. A csúszka {0} és {1} között mozog. Ha egynél több vérállomás működik, a legmagasabb beállítás a cél.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Kívánt hemogéncsomagok: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Véradás</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} leadott egy hemogéncsomagot.</HE_DonatedHemogen>
+  <HE_BedInspect>Vércél: {0} hemogéncsomag (a kolóniának {1} van).</HE_BedInspect>
+  <HE_StationInspect>Kívánt hemogéncsomagok: {0} (a kolóniának {1} van).</HE_StationInspect>
+  <HE_NeedHospitalBed>Nincs betegágyhoz kapcsolva. Tedd közvetlenül egy gyógyászati betegágy mellé.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>A kapcsolt betegágynak nincs életfunkció monitora. Az adományozás rejtve marad, amíg ahhoz az ágyhoz nem kapcsolsz életfunkció monitort.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>A vérállomás nincs áram alatt.</HE_StationUnpowered>
+  <HE_BedNotReady>a vérállomás nincs kész</HE_BedNotReady>
+  <HE_NotColonist>nem telepes</HE_NotColonist>
+  <HE_TooYoung>túl fiatal</HE_TooYoung>
+  <HE_Drafted>besorozva</HE_Drafted>
+  <HE_CantMove>nem tud mozogni</HE_CantMove>
+  <HE_CantBleed>nem tud vérezni</HE_CantBleed>
+  <HE_Sanguophage>vérivó</HE_Sanguophage>
+  <HE_Hemogenic>hemogén</HE_Hemogenic>
+  <HE_Deathresting>mélyalvásban</HE_Deathresting>
+  <HE_AlreadyScheduled>a kinyerés már be van ütemezve</HE_AlreadyScheduled>
+  <HE_NoDoctor>nincs elérhető orvos</HE_NoDoctor>
+  <HE_ActiveThreat>aktív fenyegetés a térképen</HE_ActiveThreat>
+  <HE_Pregnant>terhes</HE_Pregnant>
+  <HE_Sick>beteg</HE_Sick>
+  <HE_NeedsTreatment>kezelésre szorul</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>A véradáshoz a legkevésbé képzett orvosokat részesítsd előnyben</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>A pihenés közbeni vérvételeket először a legalacsonyabb képzettségű orvosokra korlátozza, és bővíti a kört, ha ők elfoglaltak. Kikapcsolva gyorsabb, mert kimarad az orvosi képzettség vizsgálata és az időszakos tartalékellenőrzés.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>nincs elég vér</HE_NotEnoughBlood>
+  <HE_Forbidden>tilos</HE_Forbidden>
+  <HE_BedOccupied>az ágy foglalt</HE_BedOccupied>
+  <HE_BedOwned>másnak van fenntartva</HE_BedOwned>
+  <HE_QuotaMet>elég hemogéncsomag</HE_QuotaMet>
+  <HE_CantReach>nem érhető el</HE_CantReach>
+  <HE_Reserved>foglalt</HE_Reserved>
+  <HE_BiotechRequired>Biotech kell hozzá</HE_BiotechRequired>
+
+</LanguageData>

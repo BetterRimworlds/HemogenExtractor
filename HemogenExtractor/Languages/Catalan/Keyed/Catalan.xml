@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Hemogen: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Quantes bosses d’hemogen ha de conservar la colònia. El botó mostra l’objectiu i, després, quantes en té ara la colònia.\n\nEls colons donen sang com a recreació i la prefereixen a altres alegries mentre aquest objectiu no s’assoleix. Cada visita dona una bossa i bon humor durant tres dies. El control va de {0} a {1}. Si hi ha més d’una estació de sang funcionant, mana el valor més alt.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Bosses d’hemogen desitjades: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Donar sang</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} ha donat una bossa d’hemogen.</HE_DonatedHemogen>
+  <HE_BedInspect>Objectiu de la sang: {0} bosses d’hemogen (la colònia en té {1}).</HE_BedInspect>
+  <HE_StationInspect>Bosses d’hemogen desitjades: {0} (la colònia en té {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>No està enllaçada a un llit d’hospital. Col·loca-la just al costat d’un llit d’hospital mèdic.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>El llit d’hospital enllaçat no té monitor de constants vitals. La donació resta oculta fins que se n’hi enllaci un.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>L’estació de sang no té energia.</HE_StationUnpowered>
+  <HE_BedNotReady>la sang no està a punt</HE_BedNotReady>
+  <HE_NotColonist>no és un colon</HE_NotColonist>
+  <HE_TooYoung>massa jove</HE_TooYoung>
+  <HE_Drafted>reclutat</HE_Drafted>
+  <HE_CantMove>no es pot moure</HE_CantMove>
+  <HE_CantBleed>no pot sagnar</HE_CantBleed>
+  <HE_Sanguophage>sangòfag</HE_Sanguophage>
+  <HE_Hemogenic>hemogènic</HE_Hemogenic>
+  <HE_Deathresting>permadescansa</HE_Deathresting>
+  <HE_AlreadyScheduled>extracció ja programada</HE_AlreadyScheduled>
+  <HE_NoDoctor>cap metge disponible</HE_NoDoctor>
+  <HE_ActiveThreat>amenaça activa al mapa</HE_ActiveThreat>
+  <HE_Pregnant>embarassada</HE_Pregnant>
+  <HE_Sick>malalt</HE_Sick>
+  <HE_NeedsTreatment>necessita tractament</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>Preferir els metges menys hàbils per a les donacions de sang</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Restringeix les extraccions recreatives primer als metges de menys habilitat i n’eixampla el ventall si estan ocupats. Desactivar-ho és més ràpid perquè omet les revisions d’habilitat i les comprovacions de reserva.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>no hi ha prou sang</HE_NotEnoughBlood>
+  <HE_Forbidden>prohibit</HE_Forbidden>
+  <HE_BedOccupied>llit ocupat</HE_BedOccupied>
+  <HE_BedOwned>reservat per algú altre</HE_BedOwned>
+  <HE_QuotaMet>prou bosses d’hemogen</HE_QuotaMet>
+  <HE_CantReach>no s’hi pot arribar</HE_CantReach>
+  <HE_Reserved>reservat</HE_Reserved>
+  <HE_BiotechRequired>cal Biotech</HE_BiotechRequired>
+
+</LanguageData>

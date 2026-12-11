@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>ヘモゲン: {0}（{1}）</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>コロニーが保有すべきヘモゲンパックの数。ボタンには目標と、現在の保有数が順に表示される。\n\n目標に届かないあいだ、入植者は献血を娯楽として他の娯楽より優先する。1回ごとにパックが1つ得られ、3日間気分が良くなる。スライダーの範囲は{0}から{1}。複数の血液ステーションが動いている場合、最も高い設定が目標になる。</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>必要なヘモゲンパック: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>献血する</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef}がヘモゲンパックを献血した。</HE_DonatedHemogen>
+  <HE_BedInspect>血液の目標: ヘモゲンパック{0}個（コロニーの保有は{1}）。</HE_BedInspect>
+  <HE_StationInspect>必要なヘモゲンパック: {0}（コロニーの保有は{1}）。</HE_StationInspect>
+  <HE_NeedHospitalBed>病院用ベッドに接続されていない。医療用の病院用ベッドのすぐ隣に設置すること。</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>接続された病院用ベッドにバイタルモニターがない。そのベッドにバイタルモニターが接続されるまで、献血操作は表示されない。</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>血液ステーションに電力がない。</HE_StationUnpowered>
+  <HE_BedNotReady>血液ステーションの準備ができていない</HE_BedNotReady>
+  <HE_NotColonist>入植者ではない</HE_NotColonist>
+  <HE_TooYoung>幼すぎる</HE_TooYoung>
+  <HE_Drafted>徴兵中</HE_Drafted>
+  <HE_CantMove>移動できない</HE_CantMove>
+  <HE_CantBleed>出血しない</HE_CantBleed>
+  <HE_Sanguophage>サングオファージ</HE_Sanguophage>
+  <HE_Hemogenic>ヘモゲニック</HE_Hemogenic>
+  <HE_Deathresting>死眠中</HE_Deathresting>
+  <HE_AlreadyScheduled>抽出はすでに予定されている</HE_AlreadyScheduled>
+  <HE_NoDoctor>対応できる医師がいない</HE_NoDoctor>
+  <HE_ActiveThreat>マップに脅威がいる</HE_ActiveThreat>
+  <HE_Pregnant>妊娠中</HE_Pregnant>
+  <HE_Sick>病気</HE_Sick>
+  <HE_NeedsTreatment>治療が必要</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>献血では技能の低い医師を優先する</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>娯楽としての採血を、まず技能が最も低い医師に限定し、忙しい場合は範囲を広げる。無効にすると医師の技能走査と定期的な代替確認を省くため、処理が軽くなる。</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>血液が足りない</HE_NotEnoughBlood>
+  <HE_Forbidden>禁止</HE_Forbidden>
+  <HE_BedOccupied>ベッド使用中</HE_BedOccupied>
+  <HE_BedOwned>他の誰か用に予約されている</HE_BedOwned>
+  <HE_QuotaMet>ヘモゲンパックは十分</HE_QuotaMet>
+  <HE_CantReach>到達できない</HE_CantReach>
+  <HE_Reserved>予約済み</HE_Reserved>
+  <HE_BiotechRequired>Biotechが必要</HE_BiotechRequired>
+
+</LanguageData>

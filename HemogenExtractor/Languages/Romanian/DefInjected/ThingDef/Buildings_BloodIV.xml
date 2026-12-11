@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>stație de sânge</BloodIVStation.label>
+  <BloodIVStation.description>O pompă de sânge lângă pat, care se leagă de un pat de spital la fel ca un monitor de semne vitale. Coloniștii tratează donarea de sânge aici ca recreere și o aleg înaintea altor bucurii cât timp colonia mai vrea pachete. Patul trebuie să aibă și un monitor de semne vitale legat și să fie setat ca pat medical, altfel controalele donației rămân ascunse.\n\nFiecare vizită programează o operație de extragere a unui pachet de hemogen, făcută de un medic, lasă donatorul cu pierdere gravă de sânge și îi ridică dispoziția timp de trei zile. Sanguofagii și alți coloniști hemogenici sunt excluși. Donatorii se opresc când colonia are numărul de pachete setat pe stație. Dacă funcționează mai multe stații, contează setarea cea mai mare. Necesită cercetarea patului de spital, a monitorului de semne vitale și a odihnei mortale.</BloodIVStation.description>
+
+</LanguageData>

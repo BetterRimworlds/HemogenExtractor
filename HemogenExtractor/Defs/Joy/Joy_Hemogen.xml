@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <JoyKindDef>
+    <defName>DonatingBlood</defName>
+    <label>donating blood</label>
+  </JoyKindDef>
+
+  <JoyGiverDef>
+    <defName>DonateBlood</defName>
+    <giverClass>BetterRimworlds.HemogenExtractor.JoyGiver_DonateBlood</giverClass>
+    <baseChance>1000</baseChance>
+    <jobDef>DonateHemogen</jobDef>
+    <joyKind>DonatingBlood</joyKind>
+  </JoyGiverDef>
+
+</Defs>

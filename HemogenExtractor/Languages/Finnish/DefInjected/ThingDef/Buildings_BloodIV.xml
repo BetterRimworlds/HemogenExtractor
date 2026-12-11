@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>veriasema</BloodIVStation.label>
+  <BloodIVStation.description>Vuoteen vieressä oleva veripumppu, joka kytkeytyy lääkintävuoteeseen samalla tavalla kuin terveydentilan näyttö. Siirtolaiset pitävät täällä veren luovuttamista virkistyksenä ja valitsevat sen muun ilon edelle, kun siirtokunta yhä haluaa pakkauksia. Vuoteeseen on kytkettävä myös terveydentilan näyttö, ja sen on oltava lääkintäkäytössä, tai luovutuksen ohjaimet pysyvät piilossa.\n\nJokainen käynti ajastaa lääkärille hemogeenipakkauksen oton, jättää luovuttajan vakavaan verenhukkaan ja nostaa mielialaa kolmeksi päiväksi. Sanguofaagit ja muut hemogeeniset siirtolaiset suljetaan pois. Luovutus päättyy, kun siirtokunnalla on asemaan asetettu määrä pakkauksia. Jos useita asemia on käynnissä, korkein asetus on tavoite. Vaatii lääkintävuoteen, terveydentilan näytön ja kuolonlevon tutkimuksen.</BloodIVStation.description>
+
+</LanguageData>

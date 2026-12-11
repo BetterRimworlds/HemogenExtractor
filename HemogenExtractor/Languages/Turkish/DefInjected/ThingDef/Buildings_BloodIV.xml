@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>kan istasyonu</BloodIVStation.label>
+  <BloodIVStation.description>Hasta monitörü gibi bir hastane yatağına bağlanan, yatak başı kan pompası. Koloni hâlâ paket istediği sürece koloniciler burada kan bağışını eğlence sayar ve diğer sevinçlerden önce seçer. Yatağa bir hasta monitörü de bağlı olmalı ve yatak tıbbi olarak ayarlanmalıdır; yoksa bağış kontrolleri gizli kalır.\n\nHer ziyaret, bir doktorun yapacağı hemojen paketi yapma ameliyatını planlar, bağışçıyı ağır kan kaybıyla bırakır ve üç gün boyunca ruh halini yükseltir. Sanguofajlar ve diğer hemojenik koloniciler dışlanır. Koloni, istasyonda ayarlanan paket sayısına ulaşınca bağış durur. Birden fazla istasyon çalışıyorsa en yüksek ayar hedef olur. Hastane yatağı, hasta monitörü ve ölüm uykusu araştırmalarını gerektirir.</BloodIVStation.description>
+
+</LanguageData>

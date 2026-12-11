@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>Blutinfusionsstation</BloodIVStation.label>
+  <BloodIVStation.description>Eine Blutpumpe am Bett, die sich wie ein Vitalmonitor mit einem Intensivbett verbindet. Kolonisten behandeln das Blutspenden hier als Freizeit und wählen es vor anderem Spaß, solange die Kolonie noch Beutel will. Das Bett braucht außerdem einen verbundenen Vitalmonitor und muss als medizinisches Bett eingestellt sein, sonst bleiben die Spendesteuerungen verborgen.\n\nJeder Besuch plant die Operation „Hämogen extrahieren“ für einen Arzt, hinterlässt beim Spender schweren Blutverlust und hebt drei Tage lang die Stimmung. Sanguophagen und andere hämogenische Kolonisten sind ausgeschlossen. Spenden enden, sobald die Kolonie die an der Station eingestellte Zahl an Beuteln hat. Laufen mehrere Stationen, gilt die höchste Einstellung. Erfordert die Forschung Intensivbett, Vitalmonitor und Todesschlaf.</BloodIVStation.description>
+
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>krevní stanice</BloodIVStation.label>
+  <BloodIVStation.description>Lůžková krevní pumpa, která se propojí s nemocničním lůžkem stejně jako monitor životních funkcí. Kolonisté berou darování krve tady jako zábavu a dávají mu přednost před jinou radostí, dokud kolonie ještě chce balíčky. Lůžko musí mít připojený i monitor životních funkcí a musí být nastavené jako lékařské, jinak zůstanou ovládací prvky darování skryté.\n\nKaždá návštěva naplánuje operaci odebrat hemogen, kterou provede lékař, zanechá dárce s těžkou ztrátou krve a na tři dny mu zvedne náladu. Sanguofágové a jiní hemogeničtí kolonisté jsou vyloučeni. Dárci přestanou, jakmile má kolonie počet balíčků nastavený na stanici. Pokud běží několik stanic, platí nejvyšší nastavení. Vyžaduje výzkum nemocničního lůžka, monitoru životních funkcí a mrtvospánku.</BloodIVStation.description>
+
+</LanguageData>

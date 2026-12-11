@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Hemogen: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Thuộc địa nên giữ bao nhiêu gói hemogen. Nút hiện mục tiêu trước, rồi số lượng thuộc địa đang có.\n\nKhi chưa đủ mục tiêu, dân thuộc địa hiến máu như một hình thức giải trí và ưu tiên nó hơn niềm vui khác. Mỗi lần cho một gói và tâm trạng tốt trong ba ngày. Thanh trượt chạy từ {0} đến {1}. Nếu có hơn một trạm máu đang chạy, mức cao nhất là mục tiêu.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Số gói hemogen mong muốn: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Hiến máu</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} đã hiến một gói hemogen.</HE_DonatedHemogen>
+  <HE_BedInspect>Mục tiêu máu: {0} gói hemogen (thuộc địa có {1}).</HE_BedInspect>
+  <HE_StationInspect>Số gói hemogen mong muốn: {0} (thuộc địa có {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>Chưa nối với giường y tế. Hãy đặt nó ngay cạnh một giường y tế dùng để chữa trị.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>Giường y tế đã nối không có điện tâm đồ. Việc hiến máu vẫn ẩn cho đến khi một điện tâm đồ được nối với giường đó.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>Trạm máu không có điện.</HE_StationUnpowered>
+  <HE_BedNotReady>trạm máu chưa sẵn sàng</HE_BedNotReady>
+  <HE_NotColonist>không phải dân thuộc địa</HE_NotColonist>
+  <HE_TooYoung>quá trẻ</HE_TooYoung>
+  <HE_Drafted>đang triệu tập</HE_Drafted>
+  <HE_CantMove>không thể di chuyển</HE_CantMove>
+  <HE_CantBleed>không thể chảy máu</HE_CantBleed>
+  <HE_Sanguophage>sanguophage</HE_Sanguophage>
+  <HE_Hemogenic>tạo máu</HE_Hemogenic>
+  <HE_Deathresting>đang nghỉ tử</HE_Deathresting>
+  <HE_AlreadyScheduled>việc chiết xuất đã được xếp lịch</HE_AlreadyScheduled>
+  <HE_NoDoctor>không có bác sĩ</HE_NoDoctor>
+  <HE_ActiveThreat>có mối đe dọa trên bản đồ</HE_ActiveThreat>
+  <HE_Pregnant>mang thai</HE_Pregnant>
+  <HE_Sick>ốm</HE_Sick>
+  <HE_NeedsTreatment>cần điều trị</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>Ưu tiên bác sĩ kém kỹ năng nhất cho việc hiến máu</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Giới hạn việc lấy máu giải trí trước hết ở các bác sĩ kỹ năng thấp nhất, rồi nới rộng nếu họ đang bận. Tắt mục này nhanh hơn vì bỏ qua việc quét kỹ năng bác sĩ và các lần kiểm tra dự phòng định kỳ.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>không đủ máu</HE_NotEnoughBlood>
+  <HE_Forbidden>bị cấm</HE_Forbidden>
+  <HE_BedOccupied>giường đã có người</HE_BedOccupied>
+  <HE_BedOwned>đã bị người khác chiếm</HE_BedOwned>
+  <HE_QuotaMet>đủ gói hemogen</HE_QuotaMet>
+  <HE_CantReach>không tới được</HE_CantReach>
+  <HE_Reserved>đã được giữ chỗ</HE_Reserved>
+  <HE_BiotechRequired>cần Biotech</HE_BiotechRequired>
+
+</LanguageData>

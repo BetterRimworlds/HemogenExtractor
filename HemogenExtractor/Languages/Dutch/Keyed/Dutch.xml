@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Hemogeen: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Hoeveel hemogeenpakketten de kolonie moet bewaren. De knop toont eerst het doel en dan hoeveel de kolonie er nu heeft.\n\nKolonisten doneren bloed als ontspanning en verkiezen het boven ander plezier zolang dit doel niet gehaald is. Elk bezoek levert één pakket en een goed humeur voor drie dagen. De schuif loopt van {0} tot {1}. Als er meer dan één bloedstation draait, geldt de hoogste instelling.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Gewenste hemogeenpakketten: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Bloed doneren</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} heeft een hemogeenpakket gedoneerd.</HE_DonatedHemogen>
+  <HE_BedInspect>Bloeddoel: {0} hemogeenpakketten (kolonie heeft {1}).</HE_BedInspect>
+  <HE_StationInspect>Gewenste hemogeenpakketten: {0} (kolonie heeft {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>Niet gekoppeld aan een ziekenbed. Zet het direct naast een medisch ziekenbed.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>Het gekoppelde ziekenbed heeft geen patiëntmonitor. Donatie blijft verborgen tot er een patiëntmonitor aan dat bed is gekoppeld.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>Het bloedstation heeft geen stroom.</HE_StationUnpowered>
+  <HE_BedNotReady>bloedstation niet gereed</HE_BedNotReady>
+  <HE_NotColonist>geen kolonist</HE_NotColonist>
+  <HE_TooYoung>te jong</HE_TooYoung>
+  <HE_Drafted>militair opgesteld</HE_Drafted>
+  <HE_CantMove>kan niet bewegen</HE_CantMove>
+  <HE_CantBleed>kan niet bloeden</HE_CantBleed>
+  <HE_Sanguophage>sanguofaag</HE_Sanguophage>
+  <HE_Hemogenic>hemogeen</HE_Hemogenic>
+  <HE_Deathresting>in doodsrust</HE_Deathresting>
+  <HE_AlreadyScheduled>afname al gepland</HE_AlreadyScheduled>
+  <HE_NoDoctor>geen arts beschikbaar</HE_NoDoctor>
+  <HE_ActiveThreat>actieve dreiging op de kaart</HE_ActiveThreat>
+  <HE_Pregnant>zwanger</HE_Pregnant>
+  <HE_Sick>ziek</HE_Sick>
+  <HE_NeedsTreatment>heeft behandeling nodig</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>Minst bekwame artsen voorrang geven bij bloeddonatie</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Beperkt recreatieve bloedafnames eerst tot je artsen met de laagste vaardigheid en verruimt dat als zij bezig zijn. Uitzetten is sneller, omdat vaardigheidsscans en periodieke terugvalcontroles worden overgeslagen.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>niet genoeg bloed</HE_NotEnoughBlood>
+  <HE_Forbidden>verboden</HE_Forbidden>
+  <HE_BedOccupied>bed bezet</HE_BedOccupied>
+  <HE_BedOwned>gereserveerd voor iemand anders</HE_BedOwned>
+  <HE_QuotaMet>genoeg hemogeenpakketten</HE_QuotaMet>
+  <HE_CantReach>niet bereikbaar</HE_CantReach>
+  <HE_Reserved>gereserveerd</HE_Reserved>
+  <HE_BiotechRequired>vereist Biotech</HE_BiotechRequired>
+
+</LanguageData>

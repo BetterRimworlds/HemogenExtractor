@@ -6,7 +6,7 @@
  *   GPG Fingerprint: D8EA 6E4D 5952 159D 7759  2BB4 EEB6 CE72 F441 EC41
  *   https://github.com/BetterRimworlds/BetterRimworlds.HemogenExtractor
  *
- * This file is licensed under the MIT License.
+ * This file is licensed under the Creative Commons No-Derivations v4.0 License.
  *
  * =============================================================================
  * HARMONY PATCH LOADING — DO NOT REGRESS

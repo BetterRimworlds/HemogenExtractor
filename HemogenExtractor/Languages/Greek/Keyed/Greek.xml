@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HE_DesiredPacksLabel>Αιμογόνο: {0} ({1})</HE_DesiredPacksLabel>
+  <HE_DesiredPacksDesc>Πόσα πακέτα αιμογόνου πρέπει να κρατά η αποικία. Το κουμπί δείχνει πρώτα τον στόχο και έπειτα πόσα έχει τώρα η αποικία.\n\nΟι άποικοι δίνουν αίμα ως αναψυχή και το προτιμούν από άλλη χαρά όσο ο στόχος δεν έχει καλυφθεί. Κάθε επίσκεψη δίνει ένα πακέτο και καλή διάθεση για τρεις ημέρες. Ο ρυθμιστής πηγαίνει από {0} έως {1}. Αν λειτουργούν περισσότεροι σταθμοί αίματος, ισχύει η υψηλότερη ρύθμιση.</HE_DesiredPacksDesc>
+  <HE_DesiredPacksSlider>Επιθυμητά πακέτα αιμογόνου: {0}</HE_DesiredPacksSlider>
+  <HE_DonateHemogen>Αιμοδοσία</HE_DonateHemogen>
+  <HE_DonatedHemogen>{PAWN_nameDef} έδωσε ένα πακέτο αιμογόνου.</HE_DonatedHemogen>
+  <HE_BedInspect>Στόχος αίματος: {0} πακέτα αιμογόνου (η αποικία έχει {1}).</HE_BedInspect>
+  <HE_StationInspect>Επιθυμητά πακέτα αιμογόνου: {0} (η αποικία έχει {1}).</HE_StationInspect>
+  <HE_NeedHospitalBed>Δεν είναι συνδεδεμένος με νοσοκομειακό κρεβάτι. Τοποθέτησέ τον ακριβώς δίπλα σε ιατρικό νοσοκομειακό κρεβάτι.</HE_NeedHospitalBed>
+  <HE_NeedVitalsMonitor>Το συνδεδεμένο νοσοκομειακό κρεβάτι δεν έχει οθόνη ζωτικών. Η αιμοδοσία μένει κρυφή μέχρι να συνδεθεί οθόνη ζωτικών σε εκείνο το κρεβάτι.</HE_NeedVitalsMonitor>
+  <HE_StationUnpowered>Ο σταθμός αίματος δεν έχει ρεύμα.</HE_StationUnpowered>
+  <HE_BedNotReady>ο σταθμός αίματος δεν είναι έτοιμος</HE_BedNotReady>
+  <HE_NotColonist>δεν είναι άποικος</HE_NotColonist>
+  <HE_TooYoung>πολύ νέος</HE_TooYoung>
+  <HE_Drafted>στρατολογημένος</HE_Drafted>
+  <HE_CantMove>δεν μπορεί να κινηθεί</HE_CantMove>
+  <HE_CantBleed>δεν μπορεί να αιμορραγήσει</HE_CantBleed>
+  <HE_Sanguophage>σαγκουοφάγος</HE_Sanguophage>
+  <HE_Hemogenic>αιμογονικός</HE_Hemogenic>
+  <HE_Deathresting>σε θανάσιμη ανάπαυση</HE_Deathresting>
+  <HE_AlreadyScheduled>η αφαίμαξη είναι ήδη προγραμματισμένη</HE_AlreadyScheduled>
+  <HE_NoDoctor>δεν υπάρχει διαθέσιμος γιατρός</HE_NoDoctor>
+  <HE_ActiveThreat>ενεργή απειλή στον χάρτη</HE_ActiveThreat>
+  <HE_Pregnant>έγκυος</HE_Pregnant>
+  <HE_Sick>άρρωστος</HE_Sick>
+  <HE_NeedsTreatment>χρειάζεται θεραπεία</HE_NeedsTreatment>
+  <HE_SettingPreferLeastSkilled>Προτίμηση των λιγότερο ικανών γιατρών για αιμοδοσία</HE_SettingPreferLeastSkilled>
+  <HE_SettingPreferLeastSkilledTooltip>Περιορίζει τις αιμοδοσίες αναψυχής πρώτα στους γιατρούς με τη χαμηλότερη ικανότητα και διευρύνει το εύρος αν εκείνοι είναι απασχολημένοι. Η απενεργοποίηση είναι ταχύτερη, γιατί παραλείπει τον έλεγχο ικανότητας και τους περιοδικούς εφεδρικούς ελέγχους.</HE_SettingPreferLeastSkilledTooltip>
+  <HE_NotEnoughBlood>δεν υπάρχει αρκετό αίμα</HE_NotEnoughBlood>
+  <HE_Forbidden>αποκλεισμένο</HE_Forbidden>
+  <HE_BedOccupied>το κρεβάτι είναι πιασμένο</HE_BedOccupied>
+  <HE_BedOwned>δεσμευμένο για κάποιον άλλον</HE_BedOwned>
+  <HE_QuotaMet>αρκετά πακέτα αιμογόνου</HE_QuotaMet>
+  <HE_CantReach>απρόσιτο</HE_CantReach>
+  <HE_Reserved>δεσμευμένο</HE_Reserved>
+  <HE_BiotechRequired>απαιτεί Biotech</HE_BiotechRequired>
+
+</LanguageData>

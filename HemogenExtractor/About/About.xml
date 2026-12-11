@@ -7,13 +7,17 @@
 	<supportedVersions>
 		<li>1.7</li>
 	</supportedVersions>
-	<description>A Better Rimworlds mod. Replace this description.</description>
+	<description>Adds a Blood IV Station that links to a hospital bed, in the same way a vitals monitor does. After Hospital bed, Vitals monitor, and Deathrest are researched, colonists donate blood as recreation and prefer it to other joy. Each visit gives one hemogen pack and a +10 mood for three days. The station's slider sets how many packs the colony should keep, from 1 to 250. Donation stays hidden until that hospital bed also has a vitals monitor.</description>
 	<modDependencies>
 		<li>
 			<packageId>brrainz.harmony</packageId>
 			<displayName>Harmony</displayName>
 			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
 			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		</li>
+		<li>
+			<packageId>Ludeon.RimWorld.Biotech</packageId>
+			<displayName>Biotech</displayName>
 		</li>
 	</modDependencies>
 </ModMetaData>

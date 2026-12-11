@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>stacja krwi</BloodIVStation.label>
+  <BloodIVStation.description>Przyłóżkowa pompa krwi, która łączy się z łóżkiem szpitalnym tak samo jak monitor funkcji życiowych. Koloniści traktują oddawanie tu krwi jako rozrywkę i wybierają ją przed inną radością, dopóki kolonia nadal chce pakietów. Łóżko musi mieć też podłączony monitor funkcji życiowych i być ustawione jako medyczne, inaczej sterowanie donacją pozostaje ukryte.\n\nKażda wizyta planuje operację ekstrahuj hemogen do wykonania przez lekarza, zostawia dawcę z ciężką utratą krwi i podnosi nastrój na trzy dni. Sanguofagi i inni hemogeniczni koloniści są wykluczeni. Dawcy przestają, gdy kolonia ma liczbę pakietów ustawioną na stacji. Jeśli działa kilka stacji, obowiązuje najwyższe ustawienie. Wymaga badań: łóżko szpitalne, monitor funkcji życiowych i anabioza.</BloodIVStation.description>
+
+</LanguageData>

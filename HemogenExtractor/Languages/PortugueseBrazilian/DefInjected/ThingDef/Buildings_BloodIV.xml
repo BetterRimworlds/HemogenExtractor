@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BloodIVStation.label>estação de sangue</BloodIVStation.label>
+  <BloodIVStation.description>Uma bomba de sangue ao lado da cama que se liga a uma cama de hospital, do mesmo modo que um monitor de sinais vitais. Os colonos tratam doar sangue aqui como recreação e escolhem isso antes de outras alegrias enquanto a colônia ainda quer pacotes. A cama também precisa ter um monitor de sinais vitais ligado e estar definida como cama médica, ou os controles da doação ficam ocultos.\n\nCada visita agenda uma operação para extrair um pacote de hemogênio, feita por um médico, deixa o doador com perda de sangue grave e melhora o humor por três dias. Sanguófagos e outros colonos hemogênicos são excluídos. As doações param quando a colônia tem a quantidade de pacotes definida na estação. Se várias estações estiverem funcionando, vale a configuração mais alta. Requer as pesquisas de cama de hospital, monitor de sinais vitais e descanso mortal.</BloodIVStation.description>
+
+</LanguageData>
